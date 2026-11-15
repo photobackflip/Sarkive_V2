@@ -210,7 +210,7 @@
             else {
               const hint=`${dateLabel(day)} · ${d.broadcastCount?`${d.broadcastCount} broadcast${d.broadcastCount===1?'':'s'} · `:''}${d.vodCount} VOD${d.vodCount===1?'':'s'}${d.title?' · '+d.title:''}`;
               const alpha=filters.mode==='length'&&d.durationSeconds?Math.max(.25,Math.min(1,d.durationSeconds/36000)):1;
-              cells.push(`<a data-date="${day}" data-archive class="archive-day recorded ${footageKind(d)} ${found.has(day)?'':'dim'}" href="${esc(d.href)}" aria-label="${esc(hint)}" title="${esc(hint)}" style="--day-strength:${alpha}"><span>${n}</span>${d.broadcastCount>1?'<i></i>':''}</a>`);
+              cells.push(`<a data-date="${day}" data-archive class="archive-day recorded ${footageKind(d)} ${found.has(day)?'':'dim'}" href="${esc(d.href)}" aria-label="${esc(hint)}" title="${esc(hint)}" style="--day-strength:${alpha}"><span>${n}</span></a>`);
             }
           }
           months.push(`<section class="archive-month" data-month="${month}"><h3>${new Intl.DateTimeFormat('en',{month:'short',timeZone:'UTC'}).format(first)} <small>${monthCounts.get(`${year}-${String(month+1).padStart(2,'0')}`)||0}</small></h3><div class="archive-weekdays" aria-hidden="true">${'MTWTFSS'.split('').map(x=>`<span>${x}</span>`).join('')}</div><div class="archive-days">${cells.join('')}</div></section>`);
