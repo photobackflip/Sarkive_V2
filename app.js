@@ -704,6 +704,7 @@
         order: ['alpha', 'random', 'custom'].includes(String(category?.order || '').trim()) ? String(category.order).trim() : 'random',
         homeOrder: ['alpha', 'random', 'custom'].includes(String(category?.homeOrder || '').trim()) ? String(category.homeOrder).trim() : '',
         recordIds,
+        releaseDates: category?.releaseDates || null,
         rule: category?.rule && typeof category.rule === 'object' ? category.rule : {}
       };
     })
@@ -1053,8 +1054,50 @@
     return ordered;
   }
 
+  function releasePlaytimeSeconds(game) {
+    const intervalsBySource = new Map();
+    for (const chapter of game.chapters) {
+      if (chapter.kind === 'bonus') continue;
+      for (const segment of chapter.segments) {
+        if (!Number.isFinite(segment.endSeconds)) continue;
+        const source = segment.videoId || segment.archiveId || segment.sourceUrl;
+        const key = `${segment.sourceType}:${source}`;
+        if (!intervalsBySource.has(key)) intervalsBySource.set(key, []);
+        intervalsBySource.get(key).push([segment.startSeconds, segment.endSeconds]);
+      }
+    }
+    let total = 0;
+    for (const intervals of intervalsBySource.values()) {
+      let coveredThrough = 0;
+      for (const [start, end] of intervals.sort((a, b) => a[0] - b[0])) {
+        total += Math.max(0, end - Math.max(start, coveredThrough));
+        coveredThrough = Math.max(coveredThrough, end);
+      }
+    }
+    return total;
+  }
+
+  function newReleaseRecords(releaseDates, now = new Date()) {
+    const today = now.toISOString().slice(0, 10);
+    const cutoff = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 2, 1));
+    const lastDay = new Date(Date.UTC(cutoff.getUTCFullYear(), cutoff.getUTCMonth() + 1, 0)).getUTCDate();
+    cutoff.setUTCDate(Math.min(now.getUTCDate(), lastDay));
+    const earliest = cutoff.toISOString().slice(0, 10);
+    const entries = [];
+    for (const [id, releaseDate] of Object.entries(releaseDates)) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(releaseDate) || releaseDate < earliest || releaseDate > today) continue;
+      const record = discoveryRecordsById.get(`game:${id}`);
+      if (record) entries.push({ record, releaseDate, playtime: releasePlaytimeSeconds(gamesById.get(id)) });
+    }
+    entries.sort((a, b) => b.playtime - a.playtime
+      || b.releaseDate.localeCompare(a.releaseDate)
+      || a.record.title.localeCompare(b.record.title));
+    return entries.map(({ record }) => record);
+  }
+
   function recordsForCategory(category, context = 'category') {
     if (!category) return [];
+    if (category.id === 'new-releases' && category.releaseDates) return newReleaseRecords(category.releaseDates);
 
     const explicitRecords = category.recordIds.length
       ? category.recordIds.map((id) => discoveryRecordsById.get(id)).filter(Boolean)
@@ -3550,6 +3593,7 @@
     }));
     return days.flatMap(day => (day.vods || [])
       .filter(vod => vod.playHref)
+      .sort((a, b) => (b.broadcastStartUtc || '').localeCompare(a.broadcastStartUtc || ''))
       .map(vod => ({
         id: `latest-vod:${day.date}:${vod.id}`, kind: 'vod', eyebrow: 'VOD',
         title: day.dateLabel,
@@ -3596,8 +3640,9 @@
     track.className = `archive-shelf-track archive-shelf-track--${category.cardStyle === 'landscape' ? 'landscape' : 'home'}`;
     const orderedRecords = category.loadRecords ? [] : recordsForCategory(category, 'home');
     const isNewReleases = category.id === 'new-releases';
-    const records = (isNewReleases ? orderedRecords : rotateHomeShelfLead(orderedRecords, usedLeadIds))
-      .slice(0, category.homeLimit);
+    const records = isNewReleases
+      ? orderedRecords
+      : rotateHomeShelfLead(orderedRecords, usedLeadIds).slice(0, category.homeLimit);
     if (records[0] && !isNewReleases) usedLeadIds?.add(records[0].id);
     const cardStyle = category.cardStyle === 'landscape' ? 'landscape' : 'poster';
     track.replaceChildren(...records.map((record) => createDiscoveryCard(homeShelfRecord(record), cardStyle)));
@@ -3636,7 +3681,8 @@
   }
 
   function renderHomeShelves() {
-    const categories = discoveryCategories.filter((category) => category.home);
+    const categories = discoveryCategories.filter((category) => category.home &&
+      (category.id !== 'new-releases' || recordsForCategory(category, 'home').length > 0));
     const popularIndex = categories.findIndex(category => category.id === 'popular');
     categories.splice(popularIndex < 0 ? 0 : popularIndex + 1, 0, {
       id: 'latest-vods', title: 'LATEST VODS', href: '#page=streams',

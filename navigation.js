@@ -65,15 +65,16 @@
   }
   const returnNavigation=document.querySelector('#site-return-navigation');
   const marblesNavigation=document.querySelector('#marbles-return-navigation');
-  const sectionsWithoutReturn=new Set(['home-page','sark-radio-page','archive-page','marbles-scores-page','sark-links-page','pals-page','shop-page','about-page','podcast-page','nerd-poker-page']);
+  const sectionsWithoutReturn=new Set(['home-page','archive-page','marbles-scores-page','sark-links-page','pals-page','shop-page','about-page','podcast-page']);
   function mount() {
     const section=[...document.querySelectorAll('main.content > section')].find(s=>!s.hidden);
-    const show=section && !sectionsWithoutReturn.has(section.id)
-      && (section.id!=='sark-tv-page' || params(location.hash).get('page')==='clip');
+    const playerBack=section?.querySelector('.player-back[data-site-back]');
+    const destination=state()?.previous?.href || fallback();
+    if(playerBack) playerBack.setAttribute('href',destination);
+    const show=section && !playerBack && !sectionsWithoutReturn.has(section.id);
     returnNavigation.hidden=!show;
     marblesNavigation.hidden=section?.id!=='marbles-scores-page';
     if(show) {
-      const destination=state()?.previous?.href || fallback();
       if(returnNavigation.querySelector('[data-site-back]')?.getAttribute('href')!==destination) {
         returnNavigation.innerHTML=bar();
       }

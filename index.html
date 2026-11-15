@@ -27,7 +27,7 @@
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=98b988084101">
+  <link rel="stylesheet" href="styles.css?v=1455a4d6c7ed">
   <link rel="stylesheet" href="archive.css?v=17034a1e684d">
   <link rel="stylesheet" href="responsive.css?v=4b8a26ee48e7">
 </head>
@@ -236,6 +236,9 @@
           </div>
 
           <div class="nerd-poker-dock-controls">
+            <div class="player-back-group">
+              <a class="nerd-poker-control-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+            </div>
             <button id="nerd-poker-previous" class="nerd-poker-control-button nerd-poker-skip-button" type="button" aria-label="Previous episode" disabled>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h2v14H7zm3 7 9-7v14z"/></svg>
             </button>
@@ -390,6 +393,9 @@
           </div>
 
           <div class="sark-radio-dock-controls">
+            <div class="player-back-group">
+              <a class="sark-radio-control-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+            </div>
             <button id="sark-radio-previous" class="sark-radio-control-button sark-radio-skip-button" type="button" aria-label="Previous track" disabled>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h2v14H6zm3 7 10-7v14z"/></svg>
             </button>
@@ -549,8 +555,11 @@
         <div id="backrooms-teaser-modal" class="backrooms-teaser-modal" hidden>
           <button id="backrooms-teaser-backdrop" class="backrooms-teaser-backdrop" type="button" aria-label="Close teaser"></button>
           <div class="backrooms-teaser-dialog" role="dialog" aria-modal="true" aria-label="Playing All The Backrooms teaser">
-            <div class="backrooms-teaser-head"><strong>PLAYING ALL THE BACKROOMS</strong><button id="backrooms-teaser-close" type="button" aria-label="Close teaser">×</button></div>
             <iframe id="backrooms-teaser-video" class="backrooms-teaser-video" title="Playing All The Backrooms video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen frameborder="0"></iframe>
+            <div class="backrooms-teaser-controls">
+              <div class="player-back-group"><button id="backrooms-teaser-close" class="action-button player-back" type="button" aria-label="Back to Backrooms" title="Back to Backrooms"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button></div>
+              <strong>PLAYING ALL THE BACKROOMS</strong>
+            </div>
           </div>
         </div>
       </section>
@@ -761,6 +770,9 @@
 
           <div class="sark-tv-control-row">
             <div class="video-actions" aria-label="SarkTV playback controls">
+              <div class="player-back-group">
+                <a class="action-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+              </div>
               <button id="clip-player-previous" class="action-button" type="button" title="Previous clip" hidden disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m19 5-10 7 10 7zM7 5H4v14h3z"/></svg><span class="visually-hidden">Previous clip</span></button>
               <button id="sark-tv-play-pause" class="action-button" type="button">
                 <svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg>
@@ -922,11 +934,16 @@
         </div>
 
         <div class="vod-control-bar" aria-label="VOD controls and details">
-          <button id="vod-play-pause" class="action-button vod-icon-button" type="button" title="Play" disabled>
-            <svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg>
-            <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
-            <span id="vod-play-pause-label" class="visually-hidden">Play</span>
-          </button>
+          <div class="video-actions">
+            <div class="player-back-group">
+              <a class="action-button vod-icon-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+            </div>
+            <button id="vod-play-pause" class="action-button vod-icon-button" type="button" title="Play" disabled>
+              <svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg>
+              <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
+              <span id="vod-play-pause-label" class="visually-hidden">Play</span>
+            </button>
+          </div>
           <div class="vod-player-heading">
             <h1 id="vod-player-title" class="video-title">Archived VOD</h1>
             <p id="vod-player-meta" class="segment-label"></p>
@@ -972,6 +989,9 @@
 
         <div class="game-control-bar">
           <div class="video-actions" aria-label="Playback and chapter controls">
+            <div class="player-back-group">
+              <a class="action-button game-remote-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+            </div>
 <button id="previous-chapter" class="action-button game-remote-button" type="button" title="Previous chapter" aria-label="Previous chapter" ><svg class="remote-previous" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2v14H5zm14 0L8 12l11 7z"/></svg></button>
             <button id="play-pause" class="action-button game-remote-button" type="button" title="Play" aria-label="Play" disabled>
               <svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg>
@@ -1005,7 +1025,7 @@
   </div>
 
   <noscript>This page needs JavaScript to load the game data and YouTube player.</noscript>
-  <script src="data.js?v=f3c2c5ee6178"></script>
+  <script src="data.js?v=797f4a9b064b"></script>
   <script src="nerd-poker-data.js"></script>
   <script src="radio-respawn-data.js"></script>
   <script src="respawn-inbox-data.js"></script>
@@ -1014,16 +1034,16 @@
   <script src="podcasts.js?v=v61-podcast-discovery"></script>
   <script src="marbles-scores-data.js"></script>
   <script src="pals-data.js"></script>
-  <script src="archive-discovery-data.js?v=0202e0026a2b"></script>
-  <script src="vod-index-data.js?v=643bc808352e"></script>
+  <script src="archive-discovery-data.js?v=fc58cb9ac278"></script>
+  <script src="vod-index-data.js?v=cc1b9e24d475"></script>
   <script src="backrooms-data.js"></script>
-  <script src="navigation.js?v=7f257a453887"></script>
+  <script src="navigation.js?v=0051c213db77"></script>
   <script src="backrooms.js?v=0bf49a78eff2"></script>
-  <script src="archive-catalogue.js?v=aab2d0bed70e"></script>
+  <script src="archive-catalogue.js?v=7ff12adaff91"></script>
   <script src="golden-kappa-dates.js?v=599c14679498"></script>
   <script src="archive-search.js?v=8c89bb498b4a"></script>
   <script src="responsive.js?v=c953e83de076"></script>
   <script src="archive.js?v=0c0c5189e34a"></script>
-  <script src="app.js?v=55c570e47cf1"></script>
+  <script src="app.js?v=cf08e414893d"></script>
 </body>
 </html>
