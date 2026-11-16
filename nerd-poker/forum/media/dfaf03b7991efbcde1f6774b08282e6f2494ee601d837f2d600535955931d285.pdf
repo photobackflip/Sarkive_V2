@@ -1,0 +1,5586 @@
+%PDF-1.1
+1 0 obj
+<<
+/Creator (Perl 5)
+/CreationDate (D:20150303171252)
+/Title (Spell list for Houg)
+/Author (Moonrise.org)
+/Producer ()
+/Keywords (spell Houg Illusionist )
+/Subject (Automatic Spell List)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/MediaBox [ 0 0 612 792 ]
+/Kids [  9 0 R  11 0 R  13 0 R  15 0 R  17 0 R ]
+/Count 5
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+[ /Text /PDF ]
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F1
+/BaseFont /Helvetica
+/Encoding /MacRomanEncoding
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /Helvetica-Bold
+/Encoding /MacRomanEncoding
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/BaseFont /ZapfDingbats
+/Encoding /MacRomanEncoding
+>>
+endobj
+8 0 obj
+<< /Length 13324 >>
+stream
+20 30 572 40 re
+1 w
+550 30 m 
+550 70 l 
+S
+BT
+25 60 Td
+9 TL
+/F2 8 Tf
+(Key: ) Tj
+/F3 10 Tf  (l ) Tj
+/F1 8  Tf  (= Players Handbook; ) Tj
+/F3 10 Tf  (J ) Tj
+/F1 8  Tf  (= Tome of Magic; ) Tj
+/F3 10 Tf  (h ) Tj
+/F1 8  Tf  (= F&A/P&P/DD; ) Tj
+/F3 10 Tf  (K ) Tj
+/F1 8  Tf  (= Forgotten Realms Adv.; ) Tj
+(  * = Reversible) Tj
+(The information on this page is copyrighted by TSR/WOTC/Hasbro, and its use here should not be construed as a challenge to that copyright. ) '
+(In case of conflict between this information and the original sourcebook, the sourcebook has precedence.) '
+(This summary was created by the automatic spell list generator at <http://www.moonrise.org/livingcity/spells.shtml>) '
+ET
+BT
+555 50 Td
+/F1 10 Tf  (pg. 1) Tj
+ET
+20 680 572 80 re
+1 w
+S
+BT
+/F1 18 Tf  24 TL
+25 738 Td (Spells for Houg) Tj
+/F1 12 Tf
+( (Illusionist)) Tj
+5 TL  ( ) '
+10 TL
+/F2 10 Tf
+(Allowed Schools: ) '
+/F1 10 Tf
+( Alteration, Conjuration/Summoning, Divination, Enchantment/Charm, Illusion/Phantasm) Tj
+/F2 10 Tf  14 TL
+(Spells/Level: 1st ____ 2nd ____ 3rd ____ 4th ____ 5th ____ 6th ____ 7th ____) '
+( 8th ____ 9th ____) Tj
+ET
+BT
+/F2 10 Tf
+30 680 Td 12 TL
+0 -12 Td
+() Tj
+30 0 Td
+(Name) Tj
+115 0 Td
+(S) Tj
+15 0 Td
+(School) Tj
+55 0 Td
+(Cmp) Tj
+25 0 Td
+(Range) Tj
+60 0 Td
+(Duration) Tj
+60 0 Td
+(CT) Tj
+25 0 Td
+(Area of Effect) Tj
+100 0 Td
+(Save) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 1) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Affect Normal Fires) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(10' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Armor) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Audible Glamer) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(60 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(3r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Hearing range) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Burning Hands) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(Half) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Cantrip) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(AllSchools) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10') Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Catapult) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(150') Tj
+60 0 Td
+(1 r) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 object) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Change Self) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+92.3076923076923 Tz
+(2d6r + 2r/lvl) Tj
+100 Tz
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Charm Person) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 person) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Color Spray) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(5 x 20 x) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Comprehend Languages *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(1 speaking) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Conjure Spell Component) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(1 mile/lvl) Tj
+60 0 Td
+(1r) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(3 components/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Corpselight) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt/Nec) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1 t/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 body/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Dancing Lights) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(40 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Detect Magic) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(10 x 60') Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Detect Undead) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div,Nec) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(3t) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(60' + 10'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Enlarge *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 creature or object) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Erase) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 scroll or 2 pages) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Feather Fall) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Find Familiar) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(1 mile/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2d12h) Tj
+25 0 Td
+(1 familiar) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fire Burst) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Evo) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+95.2380952380952 Tz
+(One 10'-radius circle) Tj
+100 Tz
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fist of Stone) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster's hand) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Friends) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+92.3076923076923 Tz
+(1d4r + 1r/lvl) Tj
+100 Tz
+60 0 Td
+(1) Tj
+25 0 Td
+(60' radius) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Gaze Reflection) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2r + 1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Grease) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(10 x 10') Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hold Portal) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(20 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(20 sq.'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hornung's Guess) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(300 y) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hypnotism) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(5 y) Tj
+60 0 Td
+(1r + 1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(30' cube) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Identify) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(Spcl) Tj
+25 0 Td
+(1 item/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Jump) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+92.3076923076923 Tz
+(1d3r + 1r/lvl) Tj
+100 Tz
+60 0 Td
+(1) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Know School) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+(1 r) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 target) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Lasting Breath) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(1d4r +1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(One creature/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Light) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(1t/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(20' radius) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Mending) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 object) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Message) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Metamorphose Liquids) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(1'-cube/lvl) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Mount) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+66.6666666666667 Tz
+(2 hrs. + 1 hr./lvl) Tj
+100 Tz
+60 0 Td
+(1t) Tj
+25 0 Td
+(1 mount) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Murdock's Feathery Flyer) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Nystul's Magical Aura) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1d/lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Patternweave) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(1r) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(10-foot square) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Phantasmal Force) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(60 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(400 sq.' +) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Read Magic) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Scatterspray) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1 r) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(10 foot radius) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Shocking Grasp) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Sleep) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Spider Climb) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Spook) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30') Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Taunt) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(1r) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(30' radius) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+ET
+
+endstream
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >>
+/ProcSet 4 0 R
+>>
+/Contents 8 0 R
+>>
+endobj
+10 0 obj
+<< /Length 13672 >>
+stream
+20 30 572 40 re
+1 w
+550 30 m 
+550 70 l 
+S
+BT
+25 60 Td
+9 TL
+/F2 8 Tf
+(Key: ) Tj
+/F3 10 Tf  (l ) Tj
+/F1 8  Tf  (= Players Handbook; ) Tj
+/F3 10 Tf  (J ) Tj
+/F1 8  Tf  (= Tome of Magic; ) Tj
+/F3 10 Tf  (h ) Tj
+/F1 8  Tf  (= F&A/P&P/DD; ) Tj
+/F3 10 Tf  (K ) Tj
+/F1 8  Tf  (= Forgotten Realms Adv.; ) Tj
+(  * = Reversible) Tj
+(The information on this page is copyrighted by TSR/WOTC/Hasbro, and its use here should not be construed as a challenge to that copyright. ) '
+(In case of conflict between this information and the original sourcebook, the sourcebook has precedence.) '
+(This summary was created by the automatic spell list generator at <http://www.moonrise.org/livingcity/spells.shtml>) '
+ET
+BT
+555 50 Td
+/F1 10 Tf  (pg. 2) Tj
+ET
+20 680 572 80 re
+1 w
+S
+BT
+/F1 18 Tf  24 TL
+25 738 Td (Spells for Houg) Tj
+/F1 12 Tf
+( (Illusionist)) Tj
+5 TL  ( ) '
+10 TL
+/F2 10 Tf
+(Allowed Schools: ) '
+/F1 10 Tf
+( Alteration, Conjuration/Summoning, Divination, Enchantment/Charm, Illusion/Phantasm) Tj
+/F2 10 Tf  14 TL
+(Spells/Level: 1st ____ 2nd ____ 3rd ____ 4th ____ 5th ____ 6th ____ 7th ____) '
+( 8th ____ 9th ____) Tj
+ET
+BT
+/F2 10 Tf
+30 680 Td 12 TL
+0 -12 Td
+() Tj
+30 0 Td
+(Name) Tj
+115 0 Td
+(S) Tj
+15 0 Td
+(School) Tj
+55 0 Td
+(Cmp) Tj
+25 0 Td
+(Range) Tj
+60 0 Td
+(Duration) Tj
+60 0 Td
+(CT) Tj
+25 0 Td
+(Area of Effect) Tj
+100 0 Td
+(Save) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 1 (continued)) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Unseen Servant) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+85.7142857142857 Tz
+(1 hr. + 1t/lvl) Tj
+100 Tz
+60 0 Td
+(1) Tj
+25 0 Td
+(30' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Ventriloquism) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VM) Tj
+25 0 Td
+63.1578947368421 Tz
+(10 y/lvl, max. 90 y) Tj
+100 Tz
+60 0 Td
+(4r + 1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 creature or object) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wizard Mark) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(Up to 1 sq.') Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 2) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Alter Self) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+92.3076923076923 Tz
+(3d4r + 2r/lvl) Tj
+100 Tz
+60 0 Td
+(2) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Bind) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(50' + 5'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Bladethirst) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(1 r) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+76.9230769230769 Tz
+(blade of 1 stabbing weapon) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Blindness) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+80 Tz
+(30 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Blur) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Cloak from Undead) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Continual Light *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(60' radius) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Darkness, 15' Radius) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1t + 1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(15' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Deafness) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Deeppockets) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Enc) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+63.1578947368421 Tz
+(12 hrs. + 1 hr./lvl) Tj
+100 Tz
+60 0 Td
+(1t) Tj
+25 0 Td
+(1 garment) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Detect Evil *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(10 x 180') Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Detect Invisibility) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(10y/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(ESP) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(5y/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fog Cloud) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(4r + 1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fools' Gold) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Ill) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(10 cu. in./lvl) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Forget) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1-4 creatures) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Ghost Pipes) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1 r) Tj
+25 0 Td
+(1 instrument) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Glitterdust) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(20' cube) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hypnotic Pattern) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(30' cube) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+92 Tz
+(Improved Phantasmal Force) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(60 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(200 sq.' +) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Insatiable Thirst) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(One creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Invisibility) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Irritation) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1-4 creatures in) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Knock *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(10 sq.'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Know Alignment *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(1 creature or) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Leomund's Trap) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(3r) Tj
+25 0 Td
+(Object touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Levitate) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(20 y/lvl) Tj
+60 0 Td
+(1t/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature or object) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Locate Object *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(20y/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Magic Mouth) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 object) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Melf's Acid Arrow) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(180 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 target) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Mirror Image) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(3r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(6' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Misdirection) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(8 hrs.) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature or object) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Past Life) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(One creature) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Pyrotechnics) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 fire source) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+85.1851851851852 Tz
+(Quimby's Enchanting Gourmet) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+92.3076923076923 Tz
+(1 h + 1 t/lvl) Tj
+100 Tz
+60 0 Td
+(2) Tj
+25 0 Td
+(40-foot radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Ray of Enfeeblement) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+85.7142857142857 Tz
+(10 y + 5 y/lvl) Tj
+100 Tz
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Ride the Wind) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(1t/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(One creature/lvl) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Rope Trick) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(2t/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Scare) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(30 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+92.3076923076923 Tz
+(1d4r + 1r/lvl) Tj
+100 Tz
+60 0 Td
+(2) Tj
+25 0 Td
+(15-foot radius) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Sense Shifting) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(3t) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Shatter) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(30 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(Inst) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(3' radius) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Strength) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(Person touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Summon Swarm) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(10' cube) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+58.974358974359 Tz
+(Tasha's Uncontrollable Hideous Laughter) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(1 or more creatures) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+ET
+
+endstream
+endobj
+11 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >>
+/ProcSet 4 0 R
+>>
+/Contents 10 0 R
+>>
+endobj
+12 0 obj
+<< /Length 14160 >>
+stream
+20 30 572 40 re
+1 w
+550 30 m 
+550 70 l 
+S
+BT
+25 60 Td
+9 TL
+/F2 8 Tf
+(Key: ) Tj
+/F3 10 Tf  (l ) Tj
+/F1 8  Tf  (= Players Handbook; ) Tj
+/F3 10 Tf  (J ) Tj
+/F1 8  Tf  (= Tome of Magic; ) Tj
+/F3 10 Tf  (h ) Tj
+/F1 8  Tf  (= F&A/P&P/DD; ) Tj
+/F3 10 Tf  (K ) Tj
+/F1 8  Tf  (= Forgotten Realms Adv.; ) Tj
+(  * = Reversible) Tj
+(The information on this page is copyrighted by TSR/WOTC/Hasbro, and its use here should not be construed as a challenge to that copyright. ) '
+(In case of conflict between this information and the original sourcebook, the sourcebook has precedence.) '
+(This summary was created by the automatic spell list generator at <http://www.moonrise.org/livingcity/spells.shtml>) '
+ET
+BT
+555 50 Td
+/F1 10 Tf  (pg. 3) Tj
+ET
+20 680 572 80 re
+1 w
+S
+BT
+/F1 18 Tf  24 TL
+25 738 Td (Spells for Houg) Tj
+/F1 12 Tf
+( (Illusionist)) Tj
+5 TL  ( ) '
+10 TL
+/F2 10 Tf
+(Allowed Schools: ) '
+/F1 10 Tf
+( Alteration, Conjuration/Summoning, Divination, Enchantment/Charm, Illusion/Phantasm) Tj
+/F2 10 Tf  14 TL
+(Spells/Level: 1st ____ 2nd ____ 3rd ____ 4th ____ 5th ____ 6th ____ 7th ____) '
+( 8th ____ 9th ____) Tj
+ET
+BT
+/F2 10 Tf
+30 680 Td 12 TL
+0 -12 Td
+() Tj
+30 0 Td
+(Name) Tj
+115 0 Td
+(S) Tj
+15 0 Td
+(School) Tj
+55 0 Td
+(Cmp) Tj
+25 0 Td
+(Range) Tj
+60 0 Td
+(Duration) Tj
+60 0 Td
+(CT) Tj
+25 0 Td
+(Area of Effect) Tj
+100 0 Td
+(Save) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 2 (continued)) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Vocalize) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(5 r) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+83.3333333333333 Tz
+(1 spell-casting creature) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Whispering Wind) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(1 mi./lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(2' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wizard Lock) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(30 sq.'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 3) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Alacrity) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1t+1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+76.6666666666667 Tz
+(Alamir's Fundamental Breakdown) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(One item) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Alternate Reality) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Blacklight) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(20-foot-radius globe) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Blink) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Clairaudience) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Unlimited) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(60' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Clairvoyance) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Unlimited) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(Line of sight) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Delude) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1t/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(30' radius) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Dire Charm) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+80 Tz
+(1-4 r + 1 r/lvl) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(1 individual) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Dispel Silence) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Abj/Alt) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+80 Tz
+(10-foot-radius sphere/lvl) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Explosive Runes) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(10' radius) Tj
+100 0 Td
+(None or Ha) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Far Reaching I) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fireflow) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(One fire source) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Flame Arrow) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(30 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(1r) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fly) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+92.3076923076923 Tz
+(1t/lvl + 1d6t) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fool's Speech) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1h/lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+95.2380952380952 Tz
+(Caster+1 creature/lvl) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Ghost Armor) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Con) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+66.6666666666667 Tz
+("1 creature, size H or smaller) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Gust of Wind) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(10' x 10y/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Haste) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+90.9090909090909 Tz
+(40' cube, 1 person/lvl) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hold Person) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+95.2380952380952 Tz
+(1-4 persons, 20' cube) Tj
+100 Tz
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Icelance) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Illusionary Script) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1d/lvl) Tj
+60 0 Td
+(Spcl) Tj
+25 0 Td
+(Script reader) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Infravision) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+66.6666666666667 Tz
+(2 hrs. + 1 hr./lvl) Tj
+100 Tz
+60 0 Td
+(1r) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Invisibility, 10' Radius) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(10' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Item) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(4 hrs./lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(2 cu.'/lvl) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Laeral's Dancing Dweomer) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(20 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(1 t/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+86.9565217391304 Tz
+(40-foot-diameter sphere) Tj
+100 Tz
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Leomund's Tiny Hut) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+66.6666666666667 Tz
+(4 hrs. + 1 hr./lvl) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(15'-diameter sphere) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+85.1851851851852 Tz
+(Lorloveim's Creeping Shadow) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Ill) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(7) Tj
+25 0 Td
+(The caster's shadow) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Melf's Minute Meteors) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Evo,Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(70 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(1 target/meteor) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Minor Malison) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(60 feet) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+95.2380952380952 Tz
+(30-foot-radius sphere) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Monster Summoning I) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Special) Tj
+60 0 Td
+(2r + 1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(30-yd. radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Nchaser's Glowing Globe) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(1 globe) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Nightscar) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(1 d/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(1 creature or object) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Phantom Steed) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con,Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Secret Page) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+80 Tz
+(Until dispelled) Tj
+100 Tz
+60 0 Td
+(1t) Tj
+25 0 Td
+86.9565217391304 Tz
+(1 page, up to 2' square) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Sepia Snake Sigil) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(5 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(1 sigil) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Slow) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+80 Tz
+(90 y + 10 y/lvl) Tj
+100 Tz
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(40' cube,) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Spectral Force) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+75 Tz
+(60 y + 1 yd./lvl) Tj
+100 Tz
+60 0 Td
+(Special) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+76.9230769230769 Tz
+(40-' cube + 10-' cube/leve) Tj
+100 Tz
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Squaring the Circle) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Suggestion) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+70.5882352941177 Tz
+(1 hr. + 1 hr./lvl) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Tongues *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(30' radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Water Breathing *) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+64.7058823529412 Tz
+(Ele/Water,Ele/Air) Tj
+100 Tz
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+60 Tz
+(1 hr./lvl + 1d4 hrs.) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Watery Double) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum,Enc) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+70.5882352941177 Tz
+(Special; max. 10r) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(One body of liquid) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Waves of Weariness) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(40 y) Tj
+60 0 Td
+(1 r) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+ET
+
+endstream
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >>
+/ProcSet 4 0 R
+>>
+/Contents 12 0 R
+>>
+endobj
+14 0 obj
+<< /Length 13545 >>
+stream
+20 30 572 40 re
+1 w
+550 30 m 
+550 70 l 
+S
+BT
+25 60 Td
+9 TL
+/F2 8 Tf
+(Key: ) Tj
+/F3 10 Tf  (l ) Tj
+/F1 8  Tf  (= Players Handbook; ) Tj
+/F3 10 Tf  (J ) Tj
+/F1 8  Tf  (= Tome of Magic; ) Tj
+/F3 10 Tf  (h ) Tj
+/F1 8  Tf  (= F&A/P&P/DD; ) Tj
+/F3 10 Tf  (K ) Tj
+/F1 8  Tf  (= Forgotten Realms Adv.; ) Tj
+(  * = Reversible) Tj
+(The information on this page is copyrighted by TSR/WOTC/Hasbro, and its use here should not be construed as a challenge to that copyright. ) '
+(In case of conflict between this information and the original sourcebook, the sourcebook has precedence.) '
+(This summary was created by the automatic spell list generator at <http://www.moonrise.org/livingcity/spells.shtml>) '
+ET
+BT
+555 50 Td
+/F1 10 Tf  (pg. 4) Tj
+ET
+20 680 572 80 re
+1 w
+S
+BT
+/F1 18 Tf  24 TL
+25 738 Td (Spells for Houg) Tj
+/F1 12 Tf
+( (Illusionist)) Tj
+5 TL  ( ) '
+10 TL
+/F2 10 Tf
+(Allowed Schools: ) '
+/F1 10 Tf
+( Alteration, Conjuration/Summoning, Divination, Enchantment/Charm, Illusion/Phantasm) Tj
+/F2 10 Tf  14 TL
+(Spells/Level: 1st ____ 2nd ____ 3rd ____ 4th ____ 5th ____ 6th ____ 7th ____) '
+( 8th ____ 9th ____) Tj
+ET
+BT
+/F2 10 Tf
+30 680 Td 12 TL
+0 -12 Td
+() Tj
+30 0 Td
+(Name) Tj
+115 0 Td
+(S) Tj
+15 0 Td
+(School) Tj
+55 0 Td
+(Cmp) Tj
+25 0 Td
+(Range) Tj
+60 0 Td
+(Duration) Tj
+60 0 Td
+(CT) Tj
+25 0 Td
+(Area of Effect) Tj
+100 0 Td
+(Save) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 3 (continued)) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wind Wall) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(wall, 10 x) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wizard Sight) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wraithform) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Ill) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 4) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Caligarde's Claw) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Charm Monster) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(60 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 or more creatures) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Confusion) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(120 y) Tj
+60 0 Td
+(2r + 1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Up to 60' cube) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Detect Scrying) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+92.3076923076923 Tz
+(1d6t + 1t/lvl) Tj
+100 Tz
+60 0 Td
+(3) Tj
+25 0 Td
+(120' radius) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Dilation I) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Dimension Door) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Emotion) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(20' cube) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Enchanted Weapon) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(5r/lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(Weapon\(s\) touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Encrypt) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+92.3076923076923 Tz
+(10' + 10'/lvl) Tj
+100 Tz
+60 0 Td
+(Perm) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Evard's Black Tentacles) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1r) Tj
+25 0 Td
+(30 sq.'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Extension I) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(2) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Far Reaching II) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fear) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(60' cone,) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fire Charm) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(15' radius) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fire Gate) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(Inst) Tj
+60 0 Td
+(3) Tj
+25 0 Td
+(caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fire Shield) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Evo,Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2r + 1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Fumble) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(30' cube) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Greater Malison) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Enc/Cha) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(60 feet) Tj
+60 0 Td
+(2r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+95.2380952380952 Tz
+(30-foot-radius sphere) Tj
+100 Tz
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Hallucinatory Terrain) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(20 y/lvl) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(10y/lvl cube) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Illusionary Wall) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 x 10 x 10') Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Improved Invisibility) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(4r + 1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Creature touched) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Leomund's Secure Shelter) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Enc) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(20 y) Tj
+60 0 Td
+60 Tz
+(1d4+1 hrs. + 1 hr./l) Tj
+100 Tz
+60 0 Td
+(4t) Tj
+25 0 Td
+(30 sq.'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Locate Creature) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(50 y/lvl) Tj
+60 0 Td
+(1t/lvl) Tj
+60 0 Td
+(5) Tj
+25 0 Td
+(One creature) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Magic Mirror) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Enc,Div) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1h) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Massmorph) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(10' cube/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Minor Creation) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(1 cubic'/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Missile Mastery) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(4 r) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 missile) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Monster Summoning II) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Special) Tj
+60 0 Td
+(3r + 1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(40 yd. radius) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Mordenkainen's Celerity) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Inv) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1t) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+88.4615384615385 Tz
+(Otiluke's Resilient Sphere) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Evo) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(20 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1' diameter/lvl) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Phantasmal Killer) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Phase Trap) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(20 y) Tj
+60 0 Td
+(1 r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Plague) Tj
+115 0 Td
+/F3 10 Tf
+(K) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(touch) Tj
+60 0 Td
+(7 d/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(creature touched) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Plant Growth) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(caster's lvl2) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Polymorph Other) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(5 y/lvl) Tj
+60 0 Td
+(Perm) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Polymorph Self) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(V) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(2t/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Rainbow Pattern) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Ill/Pha) Tj
+55 0 Td
+(SM) Tj
+25 0 Td
+(10 y) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(30' cube) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Rary's Mnemonic Enhancer) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1d) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(The caster) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Shadow Monsters) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Ill/Pha) Tj
+55 0 Td
+(VS) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(20' cube) Tj
+100 0 Td
+(Special) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Solid Fog) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(30 y) Tj
+60 0 Td
+92.3076923076923 Tz
+(2d4r + 1r/lvl) Tj
+100 Tz
+60 0 Td
+(4) Tj
+25 0 Td
+(20 x 10 x 10') Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Stoneskin) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1) Tj
+25 0 Td
+(1 creature) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Summon Lycanthrope) Tj
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Con/Sum) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Special) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(One creature) Tj
+100 0 Td
+(Neg.) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+95.8333333333333 Tz
+(Turn Pebble to Boulder *) Tj
+100 Tz
+115 0 Td
+/F3 10 Tf
+(J) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(Touch) Tj
+60 0 Td
+(Special) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Vacancy) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt,Ill/Pha) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(10 y/lvl) Tj
+60 0 Td
+(1 hr./lvl) Tj
+60 0 Td
+(4) Tj
+25 0 Td
+(10' radius/lvl) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+ET
+
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >>
+/ProcSet 4 0 R
+>>
+/Contents 14 0 R
+>>
+endobj
+16 0 obj
+<< /Length 1636 >>
+stream
+20 30 572 40 re
+1 w
+550 30 m 
+550 70 l 
+S
+BT
+25 60 Td
+9 TL
+/F2 8 Tf
+(Key: ) Tj
+/F3 10 Tf  (l ) Tj
+/F1 8  Tf  (= Players Handbook; ) Tj
+/F3 10 Tf  (J ) Tj
+/F1 8  Tf  (= Tome of Magic; ) Tj
+/F3 10 Tf  (h ) Tj
+/F1 8  Tf  (= F&A/P&P/DD; ) Tj
+/F3 10 Tf  (K ) Tj
+/F1 8  Tf  (= Forgotten Realms Adv.; ) Tj
+(  * = Reversible) Tj
+(The information on this page is copyrighted by TSR/WOTC/Hasbro, and its use here should not be construed as a challenge to that copyright. ) '
+(In case of conflict between this information and the original sourcebook, the sourcebook has precedence.) '
+(This summary was created by the automatic spell list generator at <http://www.moonrise.org/livingcity/spells.shtml>) '
+ET
+BT
+555 50 Td
+/F1 10 Tf  (pg. 5) Tj
+ET
+20 680 572 80 re
+1 w
+S
+BT
+/F1 18 Tf  24 TL
+25 738 Td (Spells for Houg) Tj
+/F1 12 Tf
+( (Illusionist)) Tj
+5 TL  ( ) '
+10 TL
+/F2 10 Tf
+(Allowed Schools: ) '
+/F1 10 Tf
+( Alteration, Conjuration/Summoning, Divination, Enchantment/Charm, Illusion/Phantasm) Tj
+/F2 10 Tf  14 TL
+(Spells/Level: 1st ____ 2nd ____ 3rd ____ 4th ____ 5th ____ 6th ____ 7th ____) '
+( 8th ____ 9th ____) Tj
+ET
+BT
+/F2 10 Tf
+30 680 Td 12 TL
+0 -12 Td
+() Tj
+30 0 Td
+(Name) Tj
+115 0 Td
+(S) Tj
+15 0 Td
+(School) Tj
+55 0 Td
+(Cmp) Tj
+25 0 Td
+(Range) Tj
+60 0 Td
+(Duration) Tj
+60 0 Td
+(CT) Tj
+25 0 Td
+(Area of Effect) Tj
+100 0 Td
+(Save) Tj
+75 0 Td
+-560 0 Td
+/F1 12 Tf
+(Level 4 (continued)) '
+/F1 9 Tf
+0 -12 Td
+/F3 10 Tf
+(ooo) Tj
+30 0 Td
+/F1 9 Tf
+(Wizard Eye) Tj
+115 0 Td
+/F3 10 Tf
+(l) Tj
+15 0 Td
+/F1 9 Tf
+(Alt) Tj
+55 0 Td
+(VSM) Tj
+25 0 Td
+(0) Tj
+60 0 Td
+(1r/lvl) Tj
+60 0 Td
+(1t) Tj
+25 0 Td
+(Special) Tj
+100 0 Td
+(None) Tj
+75 0 Td
+-560 0 Td
+ET
+
+endstream
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/Resources <<
+/Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >>
+/ProcSet 4 0 R
+>>
+/Contents 16 0 R
+>>
+endobj
+xref
+0 18
+0000000000 65535 f
+0000000010 00000 n
+0000000214 00000 n
+0000000331 00000 n
+0000000379 00000 n
+0000000408 00000 n
+0000000515 00000 n
+0000000627 00000 n
+0000000737 00000 n
+0000014113 00000 n
+0000014249 00000 n
+0000027974 00000 n
+0000028112 00000 n
+0000042325 00000 n
+0000042463 00000 n
+0000056061 00000 n
+0000056199 00000 n
+0000057887 00000 n
+
+trailer
+<<
+/Info 1 0 R
+/Root 3 0 R
+/Size 18
+ >>
+startxref
+58025
+%%EOF

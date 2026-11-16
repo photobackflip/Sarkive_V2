@@ -1,0 +1,386 @@
+#nerd-poker-page,
+#nerd-poker-forum-page {
+  --np-amber: #e4b65a;
+  --np-muted: #b3b1b8;
+}
+
+#nerd-poker-page:not([hidden]) {
+  --accent-soft: #fbc80b;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  height: calc(100dvh - var(--topbar-height) - 28px);
+  margin: 0;
+  padding: 0;
+}
+
+body:has(:is(#nerd-poker-page, #nerd-poker-forum-page):not([hidden])) .content {
+  padding-bottom: 14px;
+}
+
+#nerd-poker-page .nerd-poker-header {
+  align-items: flex-start;
+  gap: clamp(16px, 2.8vw, 42px);
+  min-height: 0;
+  margin: 0 0 6px;
+  padding: clamp(14px, 2.5vw, 40px);
+}
+
+.nerd-poker-header .archive-hero-backdrop {
+  background-image: url("../assets/NerdPoker2012Cover.webp");
+}
+
+#nerd-poker-page .archive-hero-art {
+  flex: 0 0 clamp(135px, min(19.5vw, 28.5dvh), 285px);
+  max-width: 35%;
+}
+
+#nerd-poker-page .archive-hero-art .archive-cover { display: block; aspect-ratio: 1; }
+#nerd-poker-page .archive-hero-copy { align-self: auto; flex: 1; min-width: 0; max-width: none; }
+#nerd-poker-page .archive-hero-copy h1 { margin: 0 0 12px; font-size: 45px; overflow-wrap: anywhere; }
+#nerd-poker-description {
+  max-width: 800px;
+  margin: 16px 0 0;
+  font-size: 14px;
+  white-space: pre-line;
+}
+
+#nerd-poker-description-toggle { display: none; }
+
+.nerd-poker-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.nerd-poker-info .archive-stream-history-toggle,
+.nerd-poker-song-button:not([hidden]) {
+  display: inline-block;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.nerd-poker-song-button:not([hidden]) { display: block; margin-top: 14px; }
+.nerd-poker-info .archive-stream-history-toggle[hidden] { display: none; }
+.nerd-poker-info .nerd-poker-info-label {
+  --accent-soft: var(--text);
+  background: transparent;
+  cursor: default;
+}
+.nerd-poker-info .archive-stream-history-toggle:disabled,
+.nerd-poker-info .archive-stream-history-toggle[aria-disabled="true"] {
+  opacity: .5;
+  background: transparent;
+  cursor: default;
+}
+
+.nerd-poker-episodes {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-height: 0;
+}
+.nerd-poker-view-tabs {
+  column-gap: clamp(7px, 1.4vw, 14px);
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.nerd-poker-view-tabs > [role="tablist"] { column-gap: inherit; }
+.nerd-poker-list-pane { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+#nerd-poker-episode-list { list-style: none; margin: 0; padding: 0; }
+.nerd-poker-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 144px), 1fr));
+  gap: 10px;
+  padding: 12px 2px 2px;
+}
+.nerd-poker-gallery-grid button {
+  aspect-ratio: 1;
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: var(--surface);
+  cursor: pointer;
+}
+.nerd-poker-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.nerd-poker-gallery-grid button:hover img { opacity: .85; }
+
+#nerd-poker-page .nerd-poker-episode-row {
+  display: block;
+  padding: 0;
+  cursor: default;
+}
+#nerd-poker-page .archive-chapter-main {
+  width: 100%;
+  padding: 14px 18px;
+  padding-inline-end: 18px;
+  align-items: center;
+  flex-wrap: nowrap;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+#nerd-poker-page .archive-chapter-number {
+  width: 32px;
+  margin-inline-end: clamp(8px, 3.2cqi, 20px);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+#nerd-poker-page .archive-chapter-copy { min-width: 0; }
+#nerd-poker-page .archive-chapter-runtime { margin-left: 0; }
+#nerd-poker-page .archive-chapter-dates { flex-basis: 124px; padding-top: 0; }
+#nerd-poker-page .nerd-poker-episode-row.is-active { background: var(--surface-raised); }
+#nerd-poker-page .nerd-poker-episode-row.is-active .archive-chapter-number { color: var(--accent-soft); }
+#nerd-poker-page .nerd-poker-episode-row.is-unavailable:not(.is-active) .archive-chapter-copy { color: var(--muted); }
+
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-control-dock {
+  position: relative;
+  inset: auto;
+  width: auto;
+  min-height: 0;
+  max-width: none;
+  margin: 0;
+  padding: 8px 14px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 2fr) minmax(0, 1fr);
+  grid-template-areas:
+    "episode progress volume"
+    "episode controls volume";
+  align-items: center;
+  gap: 0 16px;
+  transform: none;
+  border-radius: 6px;
+  background: var(--surface-raised);
+}
+#nerd-poker-forum-page:not([hidden]) {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: calc(100dvh - var(--topbar-height) - 28px);
+}
+#nerd-poker-forum-content {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+#nerd-poker-forum-content:has(+ #nerd-poker-forum-player:not(:empty)) { isolation: isolate; }
+#nerd-poker-forum-player:empty { display: none; }
+#nerd-poker-forum-player { padding-top: 12px; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-copy { grid-area: episode; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-copy strong { font-size: .8rem; font-weight: 600; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-copy span { color: var(--np-muted); }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-controls { grid-area: controls; justify-content: center; gap: 5px; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-controls .nerd-poker-skip-button {
+  width: 38px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-controls .nerd-poker-skip-button:hover:not(:disabled) {
+  background: transparent;
+  color: var(--paper);
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-controls .nerd-poker-skip-button svg {
+  width: 24px;
+  height: 24px;
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-main-control {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #f2f0ee;
+  color: #191919;
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-main-control:hover:not(:disabled) { background: #fff; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-main-control svg { width: 17px; height: 17px; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-main-control svg[aria-hidden] { fill: currentColor; }
+.nerd-poker-progress {
+  grid-area: progress;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--np-muted);
+}
+.nerd-poker-audio-options { grid-area: volume; display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
+#nerd-poker-mute {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 31px;
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  background: transparent;
+  cursor: pointer;
+}
+#nerd-poker-mute svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  width: 16px;
+  height: 16px;
+}
+#nerd-poker-mute .volume-muted, #nerd-poker-mute.is-muted .volume-waves { display: none; }
+#nerd-poker-mute.is-muted .volume-muted { display: block; }
+#nerd-poker-seek, #nerd-poker-volume {
+  --range-fill: 0%;
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+#nerd-poker-volume { max-width: 86px; }
+#nerd-poker-seek:disabled { cursor: default; opacity: .5; }
+:is(#nerd-poker-page, #nerd-poker-forum-page) input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(to right, var(--np-amber) var(--range-fill), var(--border-strong) var(--range-fill));
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(to right, var(--np-amber) var(--range-fill), var(--border-strong) var(--range-fill));
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  margin-top: -4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f2f0ee;
+}
+:is(#nerd-poker-page, #nerd-poker-forum-page) input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #f2f0ee;
+}
+.nerd-poker-audio-status { grid-column: 1 / -1; margin: 0; font-size: .8rem; color: var(--np-amber); }
+.nerd-poker-gallery {
+  --photo-display-height: max(min(62dvh, 610px), min(var(--photo-height, 0px), 78dvh, 860px));
+  width: max(min(880px, calc(100vw - 28px)), min(var(--photo-width, 0px), 82vw, 1280px));
+  padding: 40px 0 0;
+  border: 0;
+  color: var(--text);
+  background: transparent;
+}
+.nerd-poker-song {
+  width: min(calc(50vw + 480px), calc(100vw - 28px), calc((100dvh - 68px) * 16 / 9));
+}
+.nerd-poker-song iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #000;
+}
+.nerd-poker-gallery::backdrop { background: rgb(0 0 0 / .78); }
+.nerd-poker-gallery-close { position: absolute; top: 0; right: 0; }
+.nerd-poker-gallery-close button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.nerd-poker-gallery-close svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.nerd-poker-gallery figure { margin: 0; text-align: center; }
+.nerd-poker-photo-stage { position: relative; }
+.nerd-poker-photo-stage .archive-shelf-arrow { top: 50%; }
+#nerd-poker-photo {
+  display: block;
+  width: 100%;
+  height: var(--photo-display-height);
+  object-fit: contain;
+}
+.nerd-poker-photo-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: min(100%, calc(var(--photo-display-height) * var(--photo-ratio, 1)));
+  margin: 6px auto 0;
+  text-align: left;
+  color: var(--np-muted);
+}
+#nerd-poker-photo-count { white-space: nowrap; }
+:is(#nerd-poker-page, #nerd-poker-dock) :focus-visible { outline: 2px solid var(--np-amber); outline-offset: -2px; }
+
+@container sarkive-content (max-width: 640px) {
+  :is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-control-dock {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    grid-template-areas:
+      "progress progress progress"
+      "episode controls volume";
+    gap: 6px 8px;
+    padding: 6px 10px;
+  }
+  :is(#nerd-poker-page, #nerd-poker-forum-page) .nerd-poker-dock-copy span { font-size: .7rem; }
+  :is(#nerd-poker-page, #nerd-poker-forum-page) #nerd-poker-volume { width: clamp(28px, 12vw, 52px); }
+  #nerd-poker-page .archive-chapter-main { padding-block: 11px; gap: 8px; }
+  #nerd-poker-page .archive-chapter-dates { flex-basis: 110px; }
+}
+@media (max-width: 980px) {
+  #nerd-poker-page .nerd-poker-header {
+    display: grid;
+    grid-template-columns: clamp(76px, 16vw, 108px) minmax(0, 1fr);
+    gap: 12px 16px;
+    padding: 16px;
+    margin: 0;
+  }
+  #nerd-poker-page .archive-hero-art { max-width: none; }
+  #nerd-poker-page .archive-hero-copy { display: contents; }
+  #nerd-poker-page .archive-hero-copy h1 { margin-bottom: 8px; font-size: clamp(20px, 4.8vw, 28px); }
+  .nerd-poker-info { gap: 5px; }
+  .nerd-poker-info .archive-stream-history-toggle { padding: 5px 6px; }
+  .nerd-poker-description-block { grid-column: 1 / -1; min-width: 0; }
+  #nerd-poker-description {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  #nerd-poker-description:not(.is-expanded):not([hidden]) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  #nerd-poker-description.is-expanded {
+    max-height: max(3lh, calc(100dvh - var(--topbar-height) - 360px));
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  #nerd-poker-description-toggle:not([hidden]) { display: inline-block; min-height: 28px; }
+}
+
+@media (max-height: 520px) {
+  #nerd-poker-page .archive-hero-art { flex-basis: 81px; }
+  #nerd-poker-page .archive-hero-copy h1 { font-size: 1.25rem; }
+  #nerd-poker-page .nerd-poker-header { padding: 8px 12px; }
+  #nerd-poker-description.is-expanded { max-height: 3lh; overflow-y: auto; scrollbar-width: thin; }
+}
+
+@media (max-width: 980px) and (max-height: 520px) {
+  #nerd-poker-page .nerd-poker-header { grid-template-columns: 72px minmax(0, 1fr); gap: 8px 12px; }
+}

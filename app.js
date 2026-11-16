@@ -106,21 +106,19 @@
     podcastDetailChapterList: document.querySelector('#podcast-detail-chapter-list'),
     podcastEpisodesTitle: document.querySelector('#podcast-episodes-title'),
     nerdPokerPage: document.querySelector('#nerd-poker-page'),
-    nerdPokerYoutube: document.querySelector('#nerd-poker-youtube'),
-    nerdPokerPlaceholder: document.querySelector('#nerd-poker-placeholder'),
+    nerdPokerForumPage: document.querySelector('#nerd-poker-forum-page'),
+    nerdPokerForumContent: document.querySelector('#nerd-poker-forum-content'),
+    nerdPokerAudio: document.querySelector('#nerd-poker-audio'),
     nerdPokerTitle: document.querySelector('#nerd-poker-title'),
     nerdPokerDate: document.querySelector('#nerd-poker-date'),
     nerdPokerDescription: document.querySelector('#nerd-poker-description'),
-    nerdPokerLibraryCount: document.querySelector('#nerd-poker-library-count'),
     nerdPokerEpisodeList: document.querySelector('#nerd-poker-episode-list'),
     nerdPokerPlay: document.querySelector('#nerd-poker-play'),
     nerdPokerPlayLabel: document.querySelector('#nerd-poker-play-label'),
     nerdPokerPrevious: document.querySelector('#nerd-poker-previous'),
     nerdPokerNext: document.querySelector('#nerd-poker-next'),
-    nerdPokerDockArtwork: document.querySelector('#nerd-poker-dock-artwork'),
     nerdPokerDockTitle: document.querySelector('#nerd-poker-dock-title'),
     nerdPokerDockMeta: document.querySelector('#nerd-poker-dock-meta'),
-    nerdPokerDockContext: document.querySelector('#nerd-poker-dock-context'),
     watchGroupSelect: document.querySelector('#watch-group-select'),
     marblesScoresPage: document.querySelector('#marbles-scores-page'),
     marblesRaceSelect: document.querySelector('#marbles-race-select'),
@@ -591,8 +589,10 @@
 
   const nerdPokerEpisodes = (Array.isArray(rawPodcastLibrary?.episodes) ? rawPodcastLibrary.episodes : [])
     .map((episode) => {
-      const episodeNumber = Number(episode?.episodeNumber);
+      const episodeNumber = Number(episode?.episodeNumber ?? NaN);
       const playbackMetadata = nerdPokerPlaybackMetadataByEpisode.get(episodeNumber) || null;
+      const media = window.NERD_POKER_MEDIA?.[episodeNumber];
+      const runtimeSeconds = Number(media?.runtimeSeconds ?? episode?.runtimeSeconds ?? playbackMetadata?.runtimeSeconds);
       return {
         episodeNumber,
         title: String(episode?.title || playbackMetadata?.title || '').trim(),
@@ -600,18 +600,18 @@
         description: String(episode?.description || playbackMetadata?.description || '').trim(),
         url: String(episode?.url || '').trim(),
         thumbnail: String(episode?.thumbnail || rawPodcastLibrary?.thumbnail || '').trim(),
-        videoId: String(episode?.videoId || playbackMetadata?.segments?.[0]?.videoId || '').trim(),
+        audioUrl: media?.audioUrl || '',
+        forumTopic: media?.forumTopic || '',
+        photos: media?.photos || [],
         tags: uniqueDiscoveryTags(playbackMetadata?.groupTags, playbackMetadata?.tags, episode?.tags),
         people: uniqueDiscoveryTags(playbackMetadata?.groupPeople, playbackMetadata?.people, episode?.people),
         searchTerms: uniqueDiscoveryTags(playbackMetadata?.groupSearchTerms, playbackMetadata?.searchTerms, episode?.searchTerms),
         subject: String(episode?.subject || playbackMetadata?.subject || '').trim(),
         type: String(episode?.type || playbackMetadata?.type || '').trim(),
-        runtimeSeconds: Number.isFinite(Number(episode?.runtimeSeconds))
-          ? Number(episode.runtimeSeconds)
-          : (Number.isFinite(Number(playbackMetadata?.runtimeSeconds)) ? Number(playbackMetadata.runtimeSeconds) : null)
+        runtimeSeconds: Number.isFinite(runtimeSeconds) && runtimeSeconds > 0 ? runtimeSeconds : null
       };
     })
-    .filter((episode) => Number.isInteger(episode.episodeNumber) && episode.episodeNumber > 0 && episode.title)
+    .filter((episode) => Number.isInteger(episode.episodeNumber) && episode.episodeNumber >= 0 && episode.title)
     .sort((a, b) => a.episodeNumber - b.episodeNumber);
 
 
@@ -749,7 +749,7 @@
     }
     if (record.kind === 'episode') {
       if (record.collectionId === 'nerd-poker') {
-        return `#page=nerd-poker&episode=${encodeURIComponent(String(record.episodeNumber || ''))}`;
+        return `#page=nerd-poker&episode=${encodeURIComponent(String(record.episodeNumber ?? ''))}`;
       }
       const params = new URLSearchParams({ podcast: record.entryId, watch: '1', chapter: record.itemId });
       return `#${params.toString()}`;
@@ -855,7 +855,7 @@
         });
 
         if (isNerdPoker) {
-          nerdPokerEpisodes.filter((episode) => episode.videoId).forEach((episode) => {
+          nerdPokerEpisodes.forEach((episode) => {
             records.push({
               id: `episode:nerd-poker:${episode.episodeNumber}`,
               kind: 'episode',
@@ -1320,14 +1320,14 @@
 
   const nerdPoker = {
     episodes: nerdPokerEpisodes,
-    currentIndex: nerdPokerEpisodes.findIndex((episode) => episode.videoId),
-    player: null,
-    playerReady: false,
-    started: false,
-    durations: new Map()
+    currentIndex: Math.max(0, nerdPokerEpisodes.findIndex((episode) => episode.episodeNumber === 1)),
+    durations: new Map(),
+    photoCollection: [],
+    photoIndex: 0,
+    forumOriginEpisode: null,
+    libraryView: 'episodes',
+    resumeAfterSong: false
   };
-
-  if (nerdPoker.currentIndex < 0 && nerdPoker.episodes.length) nerdPoker.currentIndex = 0;
 
   const sarkRadio = {
     tracks: [],
@@ -1342,6 +1342,9 @@
     featured: null
   };
 
+  const nerdPokerControl = (id) => document.getElementById('nerd-poker-' + id);
+  const nerdPokerAudio = elements.nerdPokerAudio;
+
   function nerdPokerCurrentEpisode() {
     return nerdPoker.episodes[nerdPoker.currentIndex] || null;
   }
@@ -1353,51 +1356,173 @@
     elements.nerdPokerPlayLabel.textContent = isPlaying ? 'Pause' : 'Play';
   }
 
-  function showNerdPokerMessage(title, message) {
-    if (!elements.nerdPokerPlaceholder) return;
-    elements.nerdPokerPlaceholder.hidden = false;
-    elements.nerdPokerPlaceholder.innerHTML = `<strong>${title}</strong><span>${message}</span>`;
-  }
-
-  function hideNerdPokerMessage() {
-    if (elements.nerdPokerPlaceholder) elements.nerdPokerPlaceholder.hidden = true;
-  }
-
   function nerdPokerRuntimeSeconds(index) {
     if (nerdPoker.durations.has(index)) return nerdPoker.durations.get(index);
     const runtime = nerdPoker.episodes[index]?.runtimeSeconds;
     return Number.isFinite(runtime) && runtime > 0 ? runtime : null;
   }
 
-  function nerdPokerRuntimeLabel(index) {
-    const runtime = nerdPokerRuntimeSeconds(index);
-    if (!Number.isFinite(runtime) || runtime <= 0) return '—';
-    const seconds = Math.max(0, Math.round(runtime));
-    const hours = Math.floor(seconds / 3600);
-    const minutes = Math.floor((seconds % 3600) / 60);
-    const remainder = seconds % 60;
-    return hours > 0
-      ? [hours, minutes, remainder].map((value, partIndex) => partIndex === 0 ? String(value) : String(value).padStart(2, '0')).join(':')
-      : `${minutes}:${String(remainder).padStart(2, '0')}`;
+  function nerdPokerTime(seconds) {
+    const time = Math.floor(seconds);
+    const hours = Math.floor(time / 3600);
+    const minutes = Math.floor(time % 3600 / 60);
+    const remainder = String(time % 60).padStart(2, '0');
+    return hours ? hours + ':' + String(minutes).padStart(2, '0') + ':' + remainder : minutes + ':' + remainder;
   }
 
-  function updateNerdPokerDuration(index, seconds) {
-    if (!Number.isFinite(seconds) || seconds <= 0) return;
-    nerdPoker.durations.set(index, seconds);
-    const cell = elements.nerdPokerEpisodeList?.querySelector(`[data-episode-index="${index}"] .nerd-poker-duration-cell`);
-    if (cell) cell.textContent = nerdPokerRuntimeLabel(index);
-    if (index === nerdPoker.currentIndex) {
-      const episode = nerdPokerCurrentEpisode();
-      elements.nerdPokerDockContext.textContent = episode
-        ? `Episode ${String(episode.episodeNumber).padStart(2, '0')}  •  ${nerdPokerRuntimeLabel(index)}`
-        : 'Nerd Poker';
+  function nerdPokerRuntimeLabel(index) {
+    const duration = nerdPokerRuntimeSeconds(index);
+    return duration ? nerdPokerTime(duration) : '—';
+  }
+
+  function updateNerdPokerProgress() {
+    const duration = Number.isFinite(nerdPokerAudio.duration) ? nerdPokerAudio.duration : 0;
+    const current = nerdPokerAudio.currentTime;
+    const seek = nerdPokerControl('seek');
+    seek.disabled = duration <= 0;
+    seek.max = duration || 1;
+    seek.value = current;
+    seek.style.setProperty('--range-fill', (duration ? current / duration * 100 : 0) + '%');
+    seek.setAttribute('aria-valuetext', nerdPokerTime(current) + (duration ? ' of ' + nerdPokerTime(duration) : ''));
+    nerdPokerControl('elapsed').textContent = nerdPokerTime(current);
+    nerdPokerControl('total').textContent = duration ? nerdPokerTime(duration) : '–:––';
+    if (duration > 0 && nerdPokerAudio.src === nerdPokerCurrentEpisode()?.audioUrl
+        && nerdPoker.durations.get(nerdPoker.currentIndex) !== duration) {
+      nerdPoker.durations.set(nerdPoker.currentIndex, duration);
+      const runtime = elements.nerdPokerEpisodeList.children[nerdPoker.currentIndex]?.querySelector('.archive-chapter-runtime');
+      if (runtime) runtime.textContent = nerdPokerTime(duration);
     }
+  }
+
+  function setNerdPokerStatus(message = '') {
+    const status = nerdPokerControl('audio-status');
+    status.textContent = message;
+    status.hidden = !message;
+  }
+
+  function isNerdPokerView() {
+    return state.view === 'nerd-poker' || state.view === 'nerd-poker-forum';
+  }
+
+  function startNerdPokerAudio() {
+    const source = nerdPokerAudio.src;
+    if (nerdPokerAudio.error) nerdPokerAudio.load();
+    setNerdPokerStatus();
+    nerdPokerAudio.play().catch((error) => {
+      if (error.name !== 'AbortError' && nerdPokerAudio.src === source
+          && isNerdPokerView()) {
+        setNerdPokerStatus('Audio could not start. Try Play again.');
+      }
+    });
+  }
+
+  function cueNerdPokerAudio(episode) {
+    setNerdPokerStatus(episode.audioUrl ? '' : 'Audio upload pending');
+    elements.nerdPokerPlay.disabled = !episode.audioUrl;
+    if ((nerdPokerAudio.getAttribute('src') || '') === episode.audioUrl) return;
+    nerdPokerAudio.pause();
+    if (episode.audioUrl) nerdPokerAudio.src = episode.audioUrl;
+    else nerdPokerAudio.removeAttribute('src');
+    nerdPokerAudio.load();
+    setNerdPokerPlayingUi(false);
+    updateNerdPokerProgress();
+  }
+
+  function sizeNerdPokerPhoto() {
+    const image = nerdPokerControl('photo');
+    const gallery = nerdPokerControl('gallery');
+    gallery.style.setProperty('--photo-width', image.naturalWidth + 'px');
+    gallery.style.setProperty('--photo-height', image.naturalHeight + 'px');
+    gallery.style.setProperty('--photo-ratio', image.naturalWidth / image.naturalHeight);
+  }
+
+  function isUploadedNerdPokerPhoto(photo) {
+    return photo.startsWith('https://');
+  }
+
+  function nerdPokerEpisodePhotos(episode) {
+    return episode.photos
+      .map((src, index) => ({
+        src,
+        title: episode.title,
+        episodeNumber: episode.episodeNumber,
+        number: index + 1
+      }))
+      .filter(({ src }) => isUploadedNerdPokerPhoto(src));
+  }
+
+  function renderNerdPokerGallery() {
+    const grid = nerdPokerControl('gallery-grid');
+    if (grid.childElementCount) return;
+
+    const photos = nerdPoker.episodes.flatMap(nerdPokerEpisodePhotos);
+    const fragment = document.createDocumentFragment();
+    photos.forEach(({ src, title, episodeNumber, number }, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', title + ', photo ' + number);
+      button.addEventListener('click', () => openNerdPokerGallery(photos, index));
+
+      const thumbnail = document.createElement('img');
+      thumbnail.alt = '';
+      thumbnail.loading = 'lazy';
+      thumbnail.decoding = 'async';
+      thumbnail.width = 384;
+      thumbnail.height = 384;
+      const folder = String(episodeNumber).padStart(3, '0');
+      const filename = new URL(src).pathname.split('/').at(-1);
+      thumbnail.src = `nerd-poker/thumbnails/${folder}/${filename}.webp`;
+      thumbnail.addEventListener('error', () => { thumbnail.src = src; }, { once: true });
+      button.append(thumbnail);
+      fragment.append(button);
+    });
+    grid.append(fragment);
+  }
+
+  function openNerdPokerGallery(photos, index = 0) {
+    if (!photos.length) return;
+    nerdPoker.photoCollection = photos;
+    nerdPoker.photoIndex = index;
+    paintNerdPokerPhoto();
+    nerdPokerControl('gallery').showModal();
+  }
+
+  function paintNerdPokerPhoto() {
+    const { photoCollection, photoIndex } = nerdPoker;
+    const { src, title, number } = photoCollection[photoIndex];
+    const image = nerdPokerControl('photo');
+    image.src = src;
+    if (image.complete) {
+      sizeNerdPokerPhoto();
+    } else {
+      const gallery = nerdPokerControl('gallery');
+      gallery.style.removeProperty('--photo-width');
+      gallery.style.removeProperty('--photo-height');
+      gallery.style.removeProperty('--photo-ratio');
+    }
+    image.alt = title + ', photo ' + number;
+    nerdPokerControl('photo-title').textContent = title;
+    nerdPokerControl('photo-count').textContent = (photoIndex + 1) + ' / ' + photoCollection.length;
+    const previous = nerdPokerControl('photo-prev');
+    const next = nerdPokerControl('photo-next');
+    const focused = document.activeElement;
+    previous.hidden = photoIndex === 0;
+    next.hidden = photoIndex === photoCollection.length - 1;
+    if (focused === previous && previous.hidden) next.focus();
+    else if (focused === next && next.hidden) previous.focus();
+  }
+
+  function stepNerdPokerPhoto(direction) {
+    const index = nerdPoker.photoIndex + direction;
+    if (index < 0 || index >= nerdPoker.photoCollection.length) return;
+    nerdPoker.photoIndex = index;
+    paintNerdPokerPhoto();
   }
 
   function nerdPokerPlayableIndexFrom(startIndex, direction) {
     let index = startIndex + direction;
     while (index >= 0 && index < nerdPoker.episodes.length) {
-      if (nerdPoker.episodes[index]?.videoId) return index;
+      if (nerdPoker.episodes[index]?.audioUrl) return index;
       index += direction;
     }
     return -1;
@@ -1413,214 +1538,198 @@
     });
   }
 
+  function setNerdPokerDescriptionExpanded(expanded) {
+    const toggle = nerdPokerControl('description-toggle');
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? 'Read less' : 'Read more';
+    elements.nerdPokerDescription.classList.toggle('is-expanded', expanded);
+  }
+
+  function syncNerdPokerDescriptionToggle() {
+    const description = elements.nerdPokerDescription;
+    const expanded = description.classList.contains('is-expanded');
+    nerdPokerControl('description-toggle').hidden = description.hidden
+      || (!expanded && description.scrollHeight <= description.clientHeight + 1);
+  }
+
   function paintNerdPokerEpisode() {
     const episode = nerdPokerCurrentEpisode();
     if (!episode) return;
 
     elements.nerdPokerTitle.textContent = episode.title;
+    nerdPokerControl('episode-label').textContent = 'Episode #' + String(episode.episodeNumber).padStart(3, '0');
     elements.nerdPokerDate.textContent = episode.date;
     elements.nerdPokerDate.hidden = !episode.date;
     elements.nerdPokerDescription.textContent = episode.description;
     elements.nerdPokerDescription.hidden = !episode.description;
+    setNerdPokerDescriptionExpanded(false);
+    syncNerdPokerDescriptionToggle();
 
     elements.nerdPokerDockTitle.textContent = episode.title;
     elements.nerdPokerDockMeta.textContent = `Episode ${String(episode.episodeNumber).padStart(2, '0')}${episode.date ? `  •  ${episode.date}` : ''}`;
-    elements.nerdPokerDockContext.textContent = `Episode ${String(episode.episodeNumber).padStart(2, '0')}${nerdPokerRuntimeSeconds(nerdPoker.currentIndex) ? `  •  ${nerdPokerRuntimeLabel(nerdPoker.currentIndex)}` : ''}`;
 
-    if (episode.thumbnail) {
-      elements.nerdPokerDockArtwork.src = episode.thumbnail;
-      elements.nerdPokerDockArtwork.alt = 'Nerd Poker artwork';
-      elements.nerdPokerDockArtwork.hidden = false;
+    const discussion = nerdPokerControl('discussion');
+    const hasDiscussion = Boolean(episode.forumTopic);
+    discussion.toggleAttribute('data-archive', hasDiscussion);
+    if (hasDiscussion) {
+      discussion.removeAttribute('aria-disabled');
+      discussion.removeAttribute('title');
+      const params = new URLSearchParams({
+        page: 'nerd-poker-forum', topic: episode.forumTopic, fromEpisode: String(episode.episodeNumber)
+      });
+      discussion.href = '#' + params.toString();
     } else {
-      elements.nerdPokerDockArtwork.hidden = true;
+      discussion.removeAttribute('href');
+      discussion.setAttribute('aria-disabled', 'true');
+      discussion.title = 'No archived discussion for this episode';
     }
-
+    nerdPokerControl('song-open').hidden = episode.episodeNumber !== 153;
+    const galleryButton = nerdPokerControl('gallery-open');
+    galleryButton.disabled = !episode.photos.some(isUploadedNerdPokerPhoto);
+    galleryButton.title = galleryButton.disabled
+      ? (episode.photos.length ? 'Photo upload pending' : 'No archived photos for this episode')
+      : '';
     elements.nerdPokerPrevious.disabled = nerdPokerPlayableIndexFrom(nerdPoker.currentIndex, -1) < 0;
     elements.nerdPokerNext.disabled = nerdPokerPlayableIndexFrom(nerdPoker.currentIndex, 1) < 0;
     updateNerdPokerActiveRow();
   }
 
-  function playNerdPokerEpisodeAtIndex(index, shouldPlay = true) {
-    if (!Number.isInteger(index) || index < 0 || index >= nerdPoker.episodes.length) return;
+  function selectNerdPokerEpisode(index, shouldPlay = false) {
     const episode = nerdPoker.episodes[index];
-    if (!episode?.videoId) return;
-
+    if (!episode) return;
+    if (index !== nerdPoker.currentIndex && nerdPokerControl('gallery').open) nerdPokerControl('gallery').close();
+    if (episode.episodeNumber !== 153) nerdPokerControl('song').close();
     nerdPoker.currentIndex = index;
     paintNerdPokerEpisode();
-    hideNerdPokerMessage();
+    cueNerdPokerAudio(episode);
 
-    const params = new URLSearchParams({ page: 'nerd-poker', episode: String(episode.episodeNumber) });
-    window.SARKIVE_NAV.commit(null, '', `#${params.toString()}`);
+    if (state.view === 'nerd-poker') {
+      document.title = 'The Sarkive | Nerd Poker #' + String(episode.episodeNumber).padStart(2, '0');
+      const params = new URLSearchParams({ page: 'nerd-poker', episode: String(episode.episodeNumber) });
+      window.SARKIVE_NAV.commit(null, '', '#' + params.toString());
+    }
+    if (shouldPlay && episode.audioUrl) startNerdPokerAudio();
+  }
 
-    if (!nerdPoker.playerReady || !nerdPoker.player) return;
-    nerdPoker.started = nerdPoker.started || shouldPlay;
-    if (shouldPlay) nerdPoker.player.loadVideoById(episode.videoId);
-    else nerdPoker.player.cueVideoById(episode.videoId);
+  function revealNerdPokerEpisode() {
+    const pane = elements.nerdPokerEpisodeList.parentElement;
+    const row = elements.nerdPokerEpisodeList.children[nerdPoker.currentIndex];
+    if (!row || pane.hidden || elements.nerdPokerPage.hidden) return;
+    const { top, bottom } = pane.getBoundingClientRect();
+    const bounds = row.getBoundingClientRect();
+    if (bounds.top < top) pane.scrollTop += bounds.top - top;
+    else if (bounds.bottom > bottom) pane.scrollTop += bounds.bottom - bottom;
   }
 
   function stepNerdPokerEpisode(direction) {
     const nextIndex = nerdPokerPlayableIndexFrom(nerdPoker.currentIndex, direction);
     if (nextIndex < 0) return;
-    nerdPoker.started = true;
-    playNerdPokerEpisodeAtIndex(nextIndex, true);
+    selectNerdPokerEpisode(nextIndex, true);
+    revealNerdPokerEpisode();
   }
 
   function toggleNerdPokerPlayback() {
-    if (!nerdPoker.playerReady || !nerdPoker.player) return;
-    const episode = nerdPokerCurrentEpisode();
-    if (!episode?.videoId) return;
-    const playerState = nerdPoker.player.getPlayerState();
-    if (playerState === YT.PlayerState.PLAYING) {
-      nerdPoker.player.pauseVideo();
-    } else {
-      nerdPoker.started = true;
-      nerdPoker.player.playVideo();
+    if (!nerdPokerCurrentEpisode()?.audioUrl) return;
+    if (nerdPokerAudio.paused) startNerdPokerAudio();
+    else nerdPokerAudio.pause();
+  }
+
+  function selectNerdPokerViewTab(view) {
+    const tabs = nerdPokerControl('view-tabs');
+    const selected = nerdPokerControl('view-' + view);
+    for (const tab of tabs.querySelectorAll('[role="tab"]')) {
+      const active = tab === selected;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    }
+    nerdPoker.libraryView = view;
+    nerdPokerControl('episodes-panel').hidden = view !== 'episodes';
+    nerdPokerControl('gallery-panel').hidden = view !== 'gallery';
+    if (view === 'gallery') renderNerdPokerGallery();
+  }
+
+  function placeNerdPokerDock(inForum = false) {
+    const dock = nerdPokerControl('dock');
+    if (inForum) {
+      const forumPlayer = nerdPokerControl('forum-player');
+      if (dock.parentElement !== forumPlayer) forumPlayer.append(dock);
+    } else if (dock.parentElement !== elements.nerdPokerPage) {
+      elements.nerdPokerPage.insertBefore(dock, nerdPokerControl('gallery'));
     }
   }
 
-  function pauseNerdPoker() {
-    if (nerdPoker.playerReady && nerdPoker.player) nerdPoker.player.pauseVideo();
-    setNerdPokerPlayingUi(false);
+  function leaveNerdPokerView(keepAudio) {
+    if (!keepAudio) {
+      nerdPokerAudio.pause();
+      nerdPoker.forumOriginEpisode = null;
+      nerdPoker.resumeAfterSong = false;
+      placeNerdPokerDock();
+    }
+    nerdPokerControl('gallery').close();
+    nerdPokerControl('song').close();
+  }
+
+  function seekNerdPoker(seconds) {
+    if (Number.isFinite(nerdPokerAudio.duration)) {
+      nerdPokerAudio.currentTime = Math.min(nerdPokerAudio.duration, Math.max(0, seconds));
+      updateNerdPokerProgress();
+    }
+  }
+
+  function updateNerdPokerVolume() {
+    const volume = nerdPokerAudio.muted ? 0 : nerdPokerAudio.volume;
+    const slider = nerdPokerControl('volume');
+    slider.value = volume;
+    slider.style.setProperty('--range-fill', (volume * 100) + '%');
+    const mute = nerdPokerControl('mute');
+    mute.classList.toggle('is-muted', volume === 0);
+    mute.title = volume === 0 ? 'Unmute' : 'Mute';
+    mute.setAttribute('aria-label', mute.title);
   }
 
   function renderNerdPokerLibrary() {
-    if (!elements.nerdPokerEpisodeList) return;
-    const thumbnailFallback = String(rawPodcastLibrary?.thumbnail || '').trim();
     const fragment = document.createDocumentFragment();
 
     nerdPoker.episodes.forEach((episode, index) => {
-      const row = document.createElement('tr');
-      row.className = 'nerd-poker-episode-row';
+      const row = document.createElement('li');
+      row.className = 'archive-chapter-row nerd-poker-episode-row';
       row.dataset.episodeIndex = String(index);
       row.dataset.episodeNumber = String(episode.episodeNumber);
 
-      const isPlayable = Boolean(episode.videoId);
-      if (isPlayable) {
-        row.tabIndex = 0;
-        row.setAttribute('aria-label', `Play Nerd Poker episode ${episode.episodeNumber}: ${episode.title}`);
-      } else {
-        row.classList.add('is-unavailable');
-        row.setAttribute('aria-disabled', 'true');
-        row.title = 'Episode source not yet mapped in this build.';
-      }
+      const isPlayable = Boolean(episode.audioUrl);
+      row.classList.toggle('is-unavailable', !isPlayable);
+      row.title = isPlayable ? '' : 'Audio upload pending';
 
-      const numberCell = document.createElement('td');
-      numberCell.className = 'nerd-poker-episode-number';
-      numberCell.textContent = String(episode.episodeNumber).padStart(2, '0');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'archive-chapter-main';
+      button.addEventListener('click', () => selectNerdPokerEpisode(index, isPlayable));
 
-      const titleCell = document.createElement('td');
-      const titleWrap = document.createElement('div');
-      titleWrap.className = 'nerd-poker-list-title';
-      const artwork = document.createElement('img');
-      artwork.className = 'nerd-poker-list-artwork';
-      artwork.alt = '';
-      artwork.loading = 'lazy';
-      artwork.decoding = 'async';
-      artwork.src = episode.thumbnail || thumbnailFallback;
-      artwork.addEventListener('error', () => artwork.classList.add('is-missing'), { once: true });
+      const number = document.createElement('span');
+      number.className = 'archive-chapter-number';
+      number.textContent = String(episode.episodeNumber).padStart(2, '0');
+
+      const copy = document.createElement('span');
+      copy.className = 'archive-chapter-copy';
       const title = document.createElement('strong');
       title.textContent = episode.title;
-      titleWrap.append(artwork, title);
-      titleCell.append(titleWrap);
+      copy.append(title);
 
-      const dateCell = document.createElement('td');
-      dateCell.className = 'nerd-poker-date-cell';
-      dateCell.textContent = episode.date || '—';
+      const duration = document.createElement('span');
+      duration.className = 'archive-chapter-runtime';
+      duration.textContent = nerdPokerRuntimeLabel(index);
 
-      const durationCell = document.createElement('td');
-      durationCell.className = 'nerd-poker-duration-cell';
-      durationCell.textContent = nerdPokerRuntimeLabel(index);
+      const date = document.createElement('span');
+      date.className = 'archive-chapter-dates';
+      date.textContent = episode.date || '—';
 
-      row.append(numberCell, titleCell, dateCell, durationCell);
-
-      if (isPlayable) {
-        row.addEventListener('click', () => {
-          nerdPoker.started = true;
-          playNerdPokerEpisodeAtIndex(index, true);
-          scrollPageToTop();
-        });
-        row.addEventListener('keydown', (event) => {
-          if (event.key !== 'Enter' && event.key !== ' ') return;
-          event.preventDefault();
-          nerdPoker.started = true;
-          playNerdPokerEpisodeAtIndex(index, true);
-          scrollPageToTop();
-        });
-      }
-
+      button.append(number, copy, duration, date);
+      row.append(button);
       fragment.append(row);
     });
 
     elements.nerdPokerEpisodeList.replaceChildren(fragment);
-    const playableCount = nerdPoker.episodes.filter((episode) => episode.videoId).length;
-    elements.nerdPokerLibraryCount.textContent = `${nerdPoker.episodes.length} episodes${playableCount < nerdPoker.episodes.length ? `  •  ${playableCount} currently mapped` : ''}`;
     updateNerdPokerActiveRow();
-  }
-
-  function initNerdPokerPlayer() {
-    if (
-      nerdPoker.player ||
-      !window.YT ||
-      typeof window.YT.Player !== 'function' ||
-      !elements.nerdPokerYoutube
-    ) return;
-
-    const episode = nerdPokerCurrentEpisode();
-    if (!episode?.videoId) {
-      showNerdPokerMessage('No mapped episode source.', 'Episode metadata is available, but no playable source is mapped yet.');
-      return;
-    }
-
-    const playerVars = {
-      controls: 0,
-      disablekb: 1,
-      fs: 0,
-      playsinline: 1,
-      rel: 0
-    };
-    if (window.location.origin && window.location.origin !== 'null') playerVars.origin = window.location.origin;
-
-    nerdPoker.player = new YT.Player('nerd-poker-youtube', {
-      width: '480',
-      height: '480',
-      videoId: episode.videoId,
-      playerVars,
-      events: {
-        onReady: () => {
-          nerdPoker.playerReady = true;
-          const iframe = nerdPoker.player.getIframe();
-          if (iframe) iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-          hideNerdPokerMessage();
-          elements.nerdPokerPlay.disabled = false;
-          paintNerdPokerEpisode();
-          const duration = Number(nerdPoker.player.getDuration());
-          updateNerdPokerDuration(nerdPoker.currentIndex, duration);
-        },
-        onStateChange: (event) => {
-          setNerdPokerPlayingUi(event.data === YT.PlayerState.PLAYING);
-          if ([YT.PlayerState.PLAYING, YT.PlayerState.PAUSED, YT.PlayerState.CUED].includes(event.data)) {
-            const duration = Number(nerdPoker.player.getDuration());
-            updateNerdPokerDuration(nerdPoker.currentIndex, duration);
-          }
-          if (event.data === YT.PlayerState.ENDED) {
-            const nextIndex = nerdPokerPlayableIndexFrom(nerdPoker.currentIndex, 1);
-            if (nextIndex >= 0) playNerdPokerEpisodeAtIndex(nextIndex, true);
-          }
-        },
-        onError: (event) => {
-          const messages = {
-            2: 'The source video ID is invalid.',
-            5: 'The browser could not play this episode.',
-            100: 'The source video is unavailable or private.',
-            101: 'The uploader has disabled playback on other websites.',
-            150: 'The uploader has disabled playback on other websites.',
-            153: 'YouTube did not receive the referring site identity. Launch the page through START_SITE.bat, or deploy it to a normal web host.'
-          };
-          showNerdPokerMessage('YouTube could not load this episode.', messages[event.data] || `YouTube returned player error ${event.data}.`);
-          setNerdPokerPlayingUi(false);
-        }
-      }
-    });
   }
 
   function setSarkRadioPlayingUi(isPlaying) {
@@ -2458,6 +2567,9 @@
       const payload = window.SARKIVE_BACKROOMS_UI?.watchPayload?.(params.get('game') || '', params.get('appearance') || '');
       if (payload) return {view:'backrooms-watch', payload};
     }
+    if (params.get('podcast') === nerdPokerPlaybackEntryId || params.get('game') === nerdPokerPlaybackEntryId) {
+      return { view: 'nerd-poker', episodeNumber: nerdPokerChapterNumber(params.get('chapter')) };
+    }
     if (['streams','stream','vod-index'].includes(params.get('page'))) return {view:'archive', params};
     if (params.get('page') === 'games' || params.get('page') === 'categories' || params.has('tag') || params.get('category') === 'all-games') return {view:'archive', params};
     if (params.has('game') && !params.has('watch') && !params.has('chapter') && params.get('page') !== 'backrooms-watch') return {view:'archive', params};
@@ -2529,6 +2641,7 @@
       if (payload) return { view: 'backrooms-watch', payload };
     }
     if (pageId === 'nerd-poker') return { view: 'nerd-poker' };
+    if (pageId === 'nerd-poker-forum') return { view: 'nerd-poker-forum', params };
     if (['radio-respawn', 'respawn-inbox', 'x-play'].includes(pageId)) {
       const specialEntry = podcastForNavId(pageId);
       if (specialEntry) return { view: 'podcast-detail', entry: specialEntry, contentType: 'podcast' };
@@ -2985,7 +3098,8 @@
     setSarkTvPlayingUi(false);
   }
 
-  function pausePlayerForPageChange() {
+  function pausePlayerForPageChange({ keepNerdPokerAudio = false } = {}) {
+    window.SARKIVE_NAV.rememberForumScroll();
     state.pendingLoadMode = null;
     state.vodPendingPlay = false;
     elements.vodWatchPage.hidden = true;
@@ -3012,7 +3126,7 @@
     window.SARKIVE_BACKROOMS_UI?.hide();
 
     pauseSarkRadio();
-    pauseNerdPoker();
+    leaveNerdPokerView(keepNerdPokerAudio);
     setPlayingUi(false);
   }
 
@@ -3393,6 +3507,7 @@
 
   function hideDiscoveryPages() {
     window.SARKIVE_ARCHIVE?.hide();
+    elements.nerdPokerForumPage.hidden = true;
     elements.homePage.hidden = true;
     elements.categoryPage.hidden = true;
     elements.searchPage.hidden = true;
@@ -3417,10 +3532,13 @@
     elements.palsPage.hidden = true;
   }
 
+  function nerdPokerChapterNumber(chapterId) {
+    return Number(/^nerd-poker-ep(\d+)/.exec(chapterId)?.[1]);
+  }
+
   function showNerdPokerEpisode(episodeNumber) {
     const requestedIndex = nerdPoker.episodes.findIndex((episode) => episode.episodeNumber === Number(episodeNumber));
-    if (requestedIndex >= 0) nerdPoker.currentIndex = requestedIndex;
-    showNerdPokerPage(podcastForNavId('nerd-poker'));
+    showNerdPokerPage(podcastForNavId('nerd-poker'), requestedIndex);
   }
 
   function activateDiscoveryRecord(record) {
@@ -3989,11 +4107,22 @@
     showCategoryPage('all-games');
   }
 
-  function showNerdPokerPage(entry = podcastForNavId('nerd-poker')) {
+  function showNerdPokerPage(entry = podcastForNavId('nerd-poker'), index = -1) {
     if (!entry) {
       showGamesPage();
       return;
     }
+
+    const params = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+    const requestedEpisode = Number.parseInt(params.get('episode'), 10);
+    if (index < 0 && params.get('page') === 'nerd-poker' && Number.isInteger(requestedEpisode)) {
+      index = nerdPoker.episodes.findIndex((episode) => episode.episodeNumber === requestedEpisode);
+    }
+    const origin = nerdPoker.forumOriginEpisode;
+    const keepNerdPokerAudio = state.view === 'nerd-poker-forum' && (
+      index < 0 || index === nerdPoker.currentIndex || nerdPoker.episodes[index]?.episodeNumber === origin
+    );
+    if (keepNerdPokerAudio) index = nerdPoker.currentIndex;
 
     state.game = entry;
     state.gameIndex = playableEntries.indexOf(entry);
@@ -4001,15 +4130,10 @@
     state.view = 'nerd-poker';
     state.pageId = 'nerd-poker';
     state.navOverlayOpen = false;
-    pausePlayerForPageChange();
+    pausePlayerForPageChange({ keepNerdPokerAudio });
+    nerdPoker.forumOriginEpisode = null;
+    placeNerdPokerDock();
     hideDiscoveryPages();
-
-    const params = new URLSearchParams(window.location.hash.replace(/^#/, ''));
-    const requestedEpisode = Number.parseInt(params.get('episode'), 10);
-    if (Number.isInteger(requestedEpisode)) {
-      const requestedIndex = nerdPoker.episodes.findIndex((episode) => episode.episodeNumber === requestedEpisode && episode.videoId);
-      if (requestedIndex >= 0) nerdPoker.currentIndex = requestedIndex;
-    }
 
     elements.watchPage.hidden = true;
     elements.gamePage.hidden = true;
@@ -4025,16 +4149,89 @@
     elements.sarkTvPage.hidden = true;
     elements.palsPage.hidden = true;
     elements.nerdPokerPage.hidden = false;
+    selectNerdPokerViewTab(nerdPoker.libraryView);
 
-    renderNerdPokerLibrary();
-    paintNerdPokerEpisode();
-    initNerdPokerPlayer();
+    if (!elements.nerdPokerEpisodeList.children.length) renderNerdPokerLibrary();
+    selectNerdPokerEpisode(index >= 0 ? index : nerdPoker.currentIndex);
+    revealNerdPokerEpisode();
+    scrollPageToTop();
+    updateSiteMenu();
+  }
 
-    const episode = nerdPokerCurrentEpisode();
-    document.title = episode ? `The Sarkive | Nerd Poker #${String(episode.episodeNumber).padStart(2, '0')}` : 'The Sarkive | Nerd Poker';
-    const historyParams = new URLSearchParams({ page: 'nerd-poker' });
-    if (episode) historyParams.set('episode', String(episode.episodeNumber));
-    window.SARKIVE_NAV.commit(null, '', `#${historyParams.toString()}`);
+  function nerdPokerForumHref(url, fromEpisode) {
+    const params = new URLSearchParams({ page: 'nerd-poker-forum' });
+    const topic = url.searchParams.get('topic');
+    const page = url.searchParams.get('page');
+    const sort = url.searchParams.get('sort');
+    const post = /^#(?:comment-|elComment_)(\d+)$/.exec(url.hash)?.[1];
+    if (topic) params.set('topic', topic);
+    if (page) params.set('forumPage', page);
+    if (sort) params.set('sort', sort);
+    if (post) params.set('post', post);
+    if (fromEpisode != null) params.set('fromEpisode', String(fromEpisode));
+    return '#' + params.toString();
+  }
+
+  function renderNerdPokerForum(scrollTop = 0) {
+    if (elements.nerdPokerForumPage.hidden) return;
+    const route = new URLSearchParams(location.hash.slice(1));
+    const query = new URLSearchParams();
+    for (const [key, source] of [['topic', 'topic'], ['page', 'forumPage'], ['sort', 'sort']]) {
+      if (route.has(source)) query.set(key, route.get(source));
+    }
+    const post = route.get('post');
+    const fromEpisode = route.get('fromEpisode');
+    const origin = fromEpisode && nerdPoker.episodes.find((episode) => episode.episodeNumber === Number(fromEpisode));
+    const episode = origin && {
+      label: 'Nerd Poker Episode ' + origin.episodeNumber,
+      href: '#page=nerd-poker&episode=' + origin.episodeNumber
+    };
+    window.NERD_POKER_FORUM.render(query, post ? '#comment-' + post : '', {
+      episode,
+      scrollTop,
+      href: (url) => new URL(nerdPokerForumHref(url, origin?.episodeNumber), location.href).href,
+      navigate: (hash) => {
+        window.SARKIVE_NAV.commit(null, '', hash);
+        if (hash === episode?.href) navigateCurrentUrl();
+        else renderNerdPokerForum();
+      }
+    });
+  }
+
+  function showNerdPokerForum(params) {
+    if (!params) {
+      params = new URLSearchParams({ page: 'nerd-poker-forum' });
+      const fromEpisode = state.view === 'nerd-poker'
+        ? nerdPokerCurrentEpisode()?.episodeNumber
+        : (state.view === 'nerd-poker-forum' ? new URLSearchParams(location.hash.slice(1)).get('fromEpisode') : null);
+      if (fromEpisode != null) params.set('fromEpisode', String(fromEpisode));
+    }
+    const fromEpisode = params.get('fromEpisode');
+    const originIndex = fromEpisode
+      ? nerdPoker.episodes.findIndex((episode) => episode.episodeNumber === Number(fromEpisode))
+      : -1;
+    const keepNerdPokerAudio = isNerdPokerView();
+
+    state.view = 'nerd-poker-forum';
+    state.pageId = 'nerd-poker';
+    state.navOverlayOpen = false;
+    pausePlayerForPageChange({ keepNerdPokerAudio });
+    hideDiscoveryPages();
+    hideArchiveAndToolPages();
+    nerdPoker.forumOriginEpisode = nerdPoker.episodes[originIndex]?.episodeNumber ?? null;
+    placeNerdPokerDock(true);
+    if (!keepNerdPokerAudio) {
+      const topic = params.get('topic');
+      const topicIndex = topic ? nerdPoker.episodes.findIndex((episode) => episode.forumTopic === topic) : -1;
+      const index = originIndex >= 0 ? originIndex : topicIndex;
+      selectNerdPokerEpisode(index >= 0 ? index : nerdPoker.currentIndex);
+    }
+    elements.nerdPokerForumPage.hidden = false;
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    document.title = 'The Sarkive | Nerd Poker Forums';
+    window.SARKIVE_NAV.commit(null, '', '#' + params.toString());
+    const scrollTop = window.SARKIVE_NAV.returning ? history.state?.sarkiveNavigation?.scroll : 0;
+    renderNerdPokerForum(scrollTop);
     updateSiteMenu();
   }
 
@@ -4628,6 +4825,7 @@
       } else if (item.id === 'sark-radio') {
         showSarkRadioPage();
       } else if (item.id === 'nerd-poker') {
+        nerdPoker.libraryView = 'episodes';
         showNerdPokerPage();
       } else if (item.id === 'streams') {
         window.SARKIVE_ARCHIVE.streams();
@@ -5199,6 +5397,11 @@
   window.SARKIVE_OPEN_BACKROOMS_WATCH = payload => selectBackroomsWatch(payload, true);
 
   function selectEntry(entryId, chapterId = null, segmentIndex = 0, shouldPlay = false, contentType = null) {
+    if (entryId === nerdPokerPlaybackEntryId) {
+      showNerdPokerEpisode(nerdPokerChapterNumber(chapterId));
+      if (shouldPlay && nerdPokerCurrentEpisode()?.audioUrl) startNerdPokerAudio();
+      return;
+    }
     const resolvedType = contentType || (podcastsById.has(entryId) ? 'podcast' : 'game');
     const entryMap = resolvedType === 'podcast' ? podcastsById : gamesById;
     const entry = entryMap.get(entryId);
@@ -5440,7 +5643,6 @@
     }
 
     initSarkRadioPlayer();
-    initNerdPokerPlayer();
   };
 
   function loadYouTubeApi() {
@@ -5638,12 +5840,110 @@
     selectEntry('marbles-on-stream', raceId, 0, true, 'game');
   });
 
+  ['timeupdate', 'durationchange', 'emptied'].forEach((event) => nerdPokerAudio.addEventListener(event, updateNerdPokerProgress));
+  nerdPokerAudio.addEventListener('playing', () => {
+    setNerdPokerPlayingUi(true);
+    setNerdPokerStatus();
+  });
+  nerdPokerAudio.addEventListener('pause', () => setNerdPokerPlayingUi(false));
+  nerdPokerAudio.addEventListener('ended', () => {
+    setNerdPokerPlayingUi(false);
+    if (isNerdPokerView()) stepNerdPokerEpisode(1);
+  });
+  nerdPokerAudio.addEventListener('error', () => {
+    if (nerdPokerCurrentEpisode()?.audioUrl) setNerdPokerStatus('Internet Archive audio could not load. Try Play again.');
+  });
+  nerdPokerAudio.addEventListener('volumechange', updateNerdPokerVolume);
+  nerdPokerControl('seek').addEventListener('input', (event) => seekNerdPoker(Number(event.target.value)));
+  nerdPokerControl('volume').addEventListener('input', (event) => {
+    nerdPokerAudio.volume = Number(event.target.value);
+    nerdPokerAudio.muted = false;
+  });
+  nerdPokerControl('mute').addEventListener('click', () => {
+    if (nerdPokerAudio.volume === 0) nerdPokerAudio.volume = 1;
+    else nerdPokerAudio.muted = !nerdPokerAudio.muted;
+  });
+  updateNerdPokerVolume();
+  new ResizeObserver(syncNerdPokerDescriptionToggle).observe(elements.nerdPokerDescription);
+  nerdPokerControl('description-toggle').addEventListener('click', (event) => {
+    setNerdPokerDescriptionExpanded(event.currentTarget.getAttribute('aria-expanded') !== 'true');
+    syncNerdPokerDescriptionToggle();
+  });
+  const nerdPokerViewTabs = [...nerdPokerControl('view-tabs').querySelectorAll('[role="tab"]')];
+  nerdPokerViewTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => {
+      if (tab.getAttribute('aria-selected') === 'true') return;
+      selectNerdPokerViewTab(tab.id.slice('nerd-poker-view-'.length));
+    });
+    tab.addEventListener('keydown', (event) => {
+      const count = nerdPokerViewTabs.length;
+      let nextTab;
+      switch (event.key) {
+        case 'Home': nextTab = nerdPokerViewTabs[0]; break;
+        case 'End': nextTab = nerdPokerViewTabs[count - 1]; break;
+        case 'ArrowLeft': nextTab = nerdPokerViewTabs[(index + count - 1) % count]; break;
+        case 'ArrowRight': nextTab = nerdPokerViewTabs[(index + 1) % count]; break;
+        default: return;
+      }
+      event.preventDefault();
+      nextTab.click();
+      nextTab.focus();
+    });
+  });
+  nerdPokerControl('view-forums').addEventListener('click', () => showNerdPokerForum());
+  nerdPokerControl('gallery-open').addEventListener('click', () => {
+    openNerdPokerGallery(nerdPokerEpisodePhotos(nerdPokerCurrentEpisode()));
+  });
+  nerdPokerControl('photo').addEventListener('load', sizeNerdPokerPhoto);
+  nerdPokerControl('photo-prev').addEventListener('click', () => stepNerdPokerPhoto(-1));
+  nerdPokerControl('photo-next').addEventListener('click', () => stepNerdPokerPhoto(1));
+  function closeNerdPokerDialogOnBackdrop(dialog) {
+    function isBackdrop(event) {
+      if (event.target !== dialog) return false;
+      const { left, right, top, bottom } = dialog.getBoundingClientRect();
+      return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+    }
+
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (event) => {
+      pressedOutside = event.button === 0 && isBackdrop(event);
+    });
+    dialog.addEventListener('click', (event) => {
+      if (pressedOutside && isBackdrop(event)) dialog.close();
+      pressedOutside = false;
+    });
+  }
+
+  const nerdPokerGallery = nerdPokerControl('gallery');
+  closeNerdPokerDialogOnBackdrop(nerdPokerGallery);
+  nerdPokerGallery.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      stepNerdPokerPhoto(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+  const nerdPokerSong = nerdPokerControl('song');
+  closeNerdPokerDialogOnBackdrop(nerdPokerSong);
+  const nerdPokerSongVideo = nerdPokerControl('song-video');
+  nerdPokerControl('song-open').addEventListener('click', () => {
+    if (nerdPokerSong.open) return;
+    nerdPokerSong.showModal();
+    nerdPoker.resumeAfterSong = !nerdPokerAudio.paused && !nerdPokerAudio.ended;
+    nerdPokerAudio.pause();
+    nerdPokerSongVideo.src = nerdPokerSongVideo.dataset.src;
+  });
+  nerdPokerSong.addEventListener('close', () => {
+    if (nerdPokerSong.open) return;
+    nerdPokerSongVideo.removeAttribute('src');
+    const resume = nerdPoker.resumeAfterSong;
+    nerdPoker.resumeAfterSong = false;
+    if (resume && isNerdPokerView() && nerdPokerCurrentEpisode()?.episodeNumber === 153) {
+      startNerdPokerAudio();
+    }
+  });
   elements.nerdPokerPlay.addEventListener('click', toggleNerdPokerPlayback);
   elements.nerdPokerPrevious.addEventListener('click', () => stepNerdPokerEpisode(-1));
   elements.nerdPokerNext.addEventListener('click', () => stepNerdPokerEpisode(1));
-  elements.nerdPokerDockArtwork.addEventListener('error', () => {
-    elements.nerdPokerDockArtwork.hidden = true;
-  });
 
   elements.sarkRadioPlay.addEventListener('click', toggleSarkRadioPlayback);
   elements.sarkRadioPrevious.addEventListener('click', selectPreviousSarkRadioTrack);
@@ -5806,7 +6106,9 @@
   } else if (initial.view === 'podcast-detail') {
     showPodcastPage(initial.entry.id);
   } else if (initial.view === 'nerd-poker') {
-    showNerdPokerPage();
+    showNerdPokerEpisode(initial.episodeNumber);
+  } else if (initial.view === 'nerd-poker-forum') {
+    showNerdPokerForum(initial.params);
   } else if (initial.view === 'category') {
     showCategoryPage(initial.category.id);
   } else if (initial.view === 'tag') {

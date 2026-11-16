@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="styles.css?v=1455a4d6c7ed">
   <link rel="stylesheet" href="archive.css?v=1c62575dca29">
   <link rel="stylesheet" href="responsive.css?v=4b8a26ee48e7">
+  <link rel="stylesheet" href="nerd-poker/player.css?v=forums-trigger">
 </head>
 <body>
   <header class="topbar">
@@ -189,56 +190,60 @@
       </section>
 
       <section id="nerd-poker-page" class="nerd-poker-page" aria-labelledby="nerd-poker-title" hidden>
-        <div class="nerd-poker-hero">
-          <div class="nerd-poker-video-frame" aria-label="Current Nerd Poker episode">
-            <div id="nerd-poker-youtube"></div>
-            <div id="nerd-poker-placeholder" class="nerd-poker-placeholder" hidden>
-              <strong>Nerd Poker</strong>
-              <span>Select an archived episode to play it.</span>
+        <header class="archive-game-hero nerd-poker-header">
+          <div class="archive-hero-backdrop" aria-hidden="true"></div>
+          <div class="archive-hero-art">
+            <img class="archive-cover" src="assets/NerdPoker2012Cover.webp" alt="Nerd Poker cover art">
+          </div>
+          <div class="archive-hero-copy">
+            <div class="nerd-poker-heading">
+              <h1 id="nerd-poker-title">Loading…</h1>
+              <div class="nerd-poker-info archive-tags">
+                <span id="nerd-poker-episode-label" class="archive-stream-history-toggle nerd-poker-info-label"></span>
+                <span id="nerd-poker-date" class="archive-stream-history-toggle nerd-poker-info-label"></span>
+                <button id="nerd-poker-gallery-open" class="archive-stream-history-toggle" type="button" aria-haspopup="dialog" aria-controls="nerd-poker-gallery">EPISODE PHOTOS</button>
+                <a id="nerd-poker-discussion" class="archive-stream-history-toggle" role="link" aria-disabled="true">FORUM</a>
+              </div>
+            </div>
+            <div class="nerd-poker-description-block">
+              <p id="nerd-poker-description" class="archive-description" tabindex="0"></p>
+              <button id="nerd-poker-description-toggle" class="rr-description-toggle" type="button" aria-controls="nerd-poker-description" aria-expanded="false" hidden>Read more</button>
+              <button id="nerd-poker-song-open" class="archive-stream-history-toggle nerd-poker-song-button" type="button" aria-haspopup="dialog" aria-controls="nerd-poker-song" hidden>WATCH PATTONS SONG</button>
             </div>
           </div>
+        </header>
 
-          <div class="nerd-poker-hero-copy">
-            <h1 id="nerd-poker-title" class="nerd-poker-title">Loading…</h1>
-            <p id="nerd-poker-date" class="nerd-poker-date"></p>
-            <p id="nerd-poker-description" class="nerd-poker-description"></p>
+        <section class="nerd-poker-episodes" aria-label="Nerd Poker library">
+          <div class="archive-game-view-toggle nerd-poker-view-tabs">
+            <div id="nerd-poker-view-tabs" class="archive-game-view-toggle" role="tablist" aria-label="Nerd Poker view">
+              <button type="button" role="tab" id="nerd-poker-view-episodes" aria-controls="nerd-poker-episodes-panel" aria-selected="true">Episodes</button>
+              <span aria-hidden="true">/</span>
+              <button type="button" role="tab" id="nerd-poker-view-gallery" aria-controls="nerd-poker-gallery-panel" aria-selected="false" tabindex="-1">Gallery</button>
+            </div>
+            <span aria-hidden="true">/</span>
+            <button type="button" id="nerd-poker-view-forums">Forums</button>
           </div>
-        </div>
-
-        <section class="nerd-poker-library" aria-labelledby="nerd-poker-library-title">
-          <div class="nerd-poker-library-header">
-            <h2 id="nerd-poker-library-title">Episodes</h2>
-            <span id="nerd-poker-library-count">Loading episodes…</span>
+          <div id="nerd-poker-episodes-panel" class="nerd-poker-list-pane" tabindex="0" role="tabpanel" aria-labelledby="nerd-poker-view-episodes">
+            <ol id="nerd-poker-episode-list" class="archive-game-clip-list"></ol>
           </div>
-
-          <div class="nerd-poker-table-wrap">
-            <table class="nerd-poker-table">
-              <thead>
-                <tr>
-                  <th scope="col" class="nerd-poker-number-col">#</th>
-                  <th scope="col">Title</th>
-                  <th scope="col" class="nerd-poker-date-col">Date</th>
-                  <th scope="col" class="nerd-poker-duration-col">Duration</th>
-                </tr>
-              </thead>
-              <tbody id="nerd-poker-episode-list"></tbody>
-            </table>
+          <div id="nerd-poker-gallery-panel" class="nerd-poker-list-pane" tabindex="0" role="tabpanel" aria-labelledby="nerd-poker-view-gallery" hidden>
+            <div id="nerd-poker-gallery-grid" class="nerd-poker-gallery-grid"></div>
           </div>
         </section>
 
-        <div class="nerd-poker-control-dock" role="region" aria-label="Nerd Poker controls">
-          <div class="nerd-poker-dock-track">
-            <img id="nerd-poker-dock-artwork" class="nerd-poker-dock-artwork" alt="" hidden>
-            <div class="nerd-poker-dock-copy">
-              <strong id="nerd-poker-dock-title">Nerd Poker</strong>
-              <span id="nerd-poker-dock-meta">Episode 01</span>
-            </div>
+        <div id="nerd-poker-dock" class="nerd-poker-control-dock" role="region" aria-label="Nerd Poker controls">
+          <div class="nerd-poker-progress">
+            <span id="nerd-poker-elapsed">0:00</span>
+            <input id="nerd-poker-seek" type="range" min="0" max="1" step="1" value="0" aria-label="Episode progress" disabled>
+            <span id="nerd-poker-total">–:––</span>
+          </div>
+
+          <div class="nerd-poker-dock-copy">
+            <strong id="nerd-poker-dock-title">Nerd Poker</strong>
+            <span id="nerd-poker-dock-meta">Episode 01</span>
           </div>
 
           <div class="nerd-poker-dock-controls">
-            <div class="player-back-group">
-              <a class="nerd-poker-control-button player-back" href="#home" data-site-back aria-label="Back" title="Back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
-            </div>
             <button id="nerd-poker-previous" class="nerd-poker-control-button nerd-poker-skip-button" type="button" aria-label="Previous episode" disabled>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h2v14H7zm3 7 9-7v14z"/></svg>
             </button>
@@ -252,8 +257,44 @@
             </button>
           </div>
 
-          <div id="nerd-poker-dock-context" class="nerd-poker-dock-context">Nerd Poker</div>
+          <div class="nerd-poker-audio-options">
+            <button id="nerd-poker-mute" class="nerd-poker-control-button" type="button" aria-label="Mute" title="Mute">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="volume-waves" d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/><path class="volume-muted" d="m15 9 6 6m0-6-6 6"/></svg>
+            </button>
+            <input id="nerd-poker-volume" type="range" min="0" max="1" step=".01" value="1" aria-label="Volume">
+          </div>
+          <p id="nerd-poker-audio-status" class="nerd-poker-audio-status" role="status" hidden></p>
         </div>
+        <dialog id="nerd-poker-gallery" class="nerd-poker-gallery" aria-label="Episode gallery">
+          <form class="nerd-poker-gallery-close" method="dialog">
+            <button aria-label="Close gallery" autofocus>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </form>
+          <figure>
+            <div class="nerd-poker-photo-stage">
+              <img id="nerd-poker-photo" alt="">
+              <button id="nerd-poker-photo-prev" class="archive-shelf-arrow archive-shelf-arrow--previous" type="button" aria-label="Previous photo" hidden>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg>
+              </button>
+              <button id="nerd-poker-photo-next" class="archive-shelf-arrow archive-shelf-arrow--next" type="button" aria-label="Next photo" hidden>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg>
+              </button>
+            </div>
+            <figcaption class="nerd-poker-photo-caption" aria-live="polite" aria-atomic="true">
+              <span id="nerd-poker-photo-title"></span>
+              <span id="nerd-poker-photo-count"></span>
+            </figcaption>
+          </figure>
+        </dialog>
+        <dialog id="nerd-poker-song" class="nerd-poker-gallery nerd-poker-song" aria-label="Patton's song">
+          <form class="nerd-poker-gallery-close" method="dialog">
+            <button aria-label="Close video" autofocus>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </form>
+          <iframe id="nerd-poker-song-video" title="Patton's song" data-src="https://www.youtube.com/embed/i7SWdkD5Z5o?autoplay=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+        </dialog>
       </section>
 
       <section id="podcast-page" class="game-page podcast-page" aria-labelledby="podcast-detail-title" hidden>
@@ -1020,13 +1061,19 @@
           <div id="chapter-list" class="chapter-list watch-chapter-list"></div>
         </dialog>
       </section>
+      <section id="nerd-poker-forum-page" aria-label="Nerd Poker Forums" hidden>
+        <div id="nerd-poker-forum-content" tabindex="0">Loading the forum&hellip;</div>
+        <div id="nerd-poker-forum-player"></div>
+      </section>
       <section id="archive-page" class="archive-page" hidden aria-live="polite"></section>
+      <audio id="nerd-poker-audio" preload="metadata" hidden></audio>
     </main>
   </div>
 
   <noscript>This page needs JavaScript to load the game data and YouTube player.</noscript>
-  <script src="data.js?v=797f4a9b064b"></script>
-  <script src="nerd-poker-data.js"></script>
+  <script src="data.js?v=nerd-poker-descriptions"></script>
+  <script src="nerd-poker-data.js?v=live-at-largo"></script>
+  <script src="nerd-poker/episodes.js?v=complete-photo-archive"></script>
   <script src="radio-respawn-data.js"></script>
   <script src="respawn-inbox-data.js"></script>
   <script src="sarks-windowless-fun-van-data.js"></script>
@@ -1037,13 +1084,14 @@
   <script src="archive-discovery-data.js?v=fc58cb9ac278"></script>
   <script src="vod-index-data.js?v=cc1b9e24d475"></script>
   <script src="backrooms-data.js"></script>
-  <script src="navigation.js?v=0051c213db77"></script>
+  <script src="navigation.js?v=forum-scroll-pane"></script>
   <script src="backrooms.js?v=0bf49a78eff2"></script>
   <script src="archive-catalogue.js?v=7ff12adaff91"></script>
   <script src="golden-kappa-dates.js?v=599c14679498"></script>
   <script src="archive-search.js?v=8c89bb498b4a"></script>
   <script src="responsive.js?v=c953e83de076"></script>
   <script src="archive.js?v=dbff21370373"></script>
-  <script src="app.js?v=cf08e414893d"></script>
+  <script src="nerd-poker/forum/forum.js?v=scroll-pane"></script>
+  <script src="app.js?v=nerd-poker-forums-trigger"></script>
 </body>
 </html>

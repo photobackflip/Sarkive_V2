@@ -8,6 +8,7 @@
   const esc=value=>String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function key(hash) {
     const p=params(hash), page=p.get('page');
+    if(page==='nerd-poker-forum') return p.toString();
     if(page==='clip') return 'clip:'+p.get('from')+':'+p.get('id');
     if(page==='backrooms-watch') return 'backrooms-watch:'+p.get('game');
     if(p.has('game') || p.has('podcast')) {
@@ -44,14 +45,25 @@
     return '#home';
   }
   function state() {return history.state?.[field];}
+  const forumScrollPane = document.querySelector('#nerd-poker-forum-content');
+  function isForumRoute() {return params(location.hash).get('page')==='nerd-poker-forum';}
+  function currentScroll() {
+    if (!isForumRoute()) return window.scrollY;
+    return forumScrollPane?.getClientRects().length ? forumScrollPane.scrollTop : state()?.scroll || 0;
+  }
+  function rememberForumScroll() {
+    if (returning || !isForumRoute() || !forumScrollPane?.getClientRects().length) return;
+    replace({...history.state,[field]:{...state(),scroll:forumScrollPane.scrollTop}},'',location.href);
+  }
   function commit(data,title,url) {
     const target=new URL(url || location.href,location.href);
     if(target.origin!==location.origin || target.pathname!==location.pathname) throw new Error('Navigation must stay within the Sarkive.');
     const old=state(), changed=key(location.hash)!==key(target.hash);
     const base={...(history.state || {}),...(data || {})};
     if(changed && !returning) {
-      const source={href:location.hash || '#home',scroll:window.scrollY};
-      replace({...base,[field]:{...old,scroll:window.scrollY}},'',location.href);
+      const scroll=currentScroll();
+      const source={href:location.hash || '#home',scroll};
+      replace({...base,[field]:{...old,scroll}},'',location.href);
       push({...base,[field]:{previous:source,scroll:0}},title,target.href);
     } else {
       replace({...base,[field]:old || {previous:null,scroll:0}},title,target.href);
@@ -65,7 +77,7 @@
   }
   const returnNavigation=document.querySelector('#site-return-navigation');
   const marblesNavigation=document.querySelector('#marbles-return-navigation');
-  const sectionsWithoutReturn=new Set(['home-page','archive-page','marbles-scores-page','sark-links-page','pals-page','shop-page','about-page','podcast-page']);
+  const sectionsWithoutReturn=new Set(['home-page','archive-page','marbles-scores-page','sark-links-page','pals-page','shop-page','about-page','podcast-page','nerd-poker-page','nerd-poker-forum-page']);
   function mount() {
     const section=[...document.querySelectorAll('main.content > section')].find(s=>!s.hidden);
     const playerBack=section?.querySelector('.player-back[data-site-back]');
@@ -91,7 +103,8 @@
     mount();
     if(!returning) return;
     requestAnimationFrame(()=>{
-      window.scrollTo({top:state()?.scroll || 0,left:0,behavior:'instant'});
+      const top=isForumRoute() ? 0 : state()?.scroll || 0;
+      window.scrollTo({top,left:0,behavior:'instant'});
       returning=false;
     });
   }
@@ -103,5 +116,5 @@
   });
   replace({...history.state,[field]:state() || {previous:null,scroll:0}},'',location.href);
   history.scrollRestoration='manual';
-  window.SARKIVE_NAV={commit,bar,back,finish,mount,get returning(){return returning;}};
+  window.SARKIVE_NAV={commit,bar,back,finish,mount,rememberForumScroll,get returning(){return returning;}};
 })();

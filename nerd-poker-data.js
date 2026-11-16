@@ -6,6 +6,23 @@ window.NERD_POKER_DATA = {
   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
   "episodes": [
     {
+      "episodeNumber": 0,
+      "title": "Live at Largo",
+      "date": "June 8, 2016",
+      "description": "The Nerd Poker crew reunited for a live D&D bonus episode at Largo at the Coronet in Los Angeles on May 24, 2016. Brian Posehn hosts, with Blaine Capatch as Dungeon Master and Gerry Duggan, Ken Daly, Dan Telfer, Chris Hardwick, Brendon Small, and Steve Agee joining the game. The show was a benefit for Telfer and was released on Howl.",
+      "url": "https://archive.org/details/nerd-poker-earwolf-000",
+      "people": [
+        "Brian Posehn",
+        "Blaine Capatch",
+        "Gerry Duggan",
+        "Ken Daly",
+        "Dan Telfer",
+        "Chris Hardwick",
+        "Brendon Small",
+        "Steve Agee"
+      ]
+    },
+    {
       "episodeNumber": 1,
       "title": "Let the Game Begin!",
       "date": "November 28, 2012",
@@ -224,7 +241,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 14,
       "title": "The Control Room",
       "date": "February 27, 2013",
-      "description": "Whispers are used as the gang finally stumbles upon the collector’s control room. While figuring out what their next move will be, Amarth Amon (Brian Posehn) & Mildred Maxton (Sarah Guzzardo) surprise each other by switching roles and Blackee Green (Blaine Capatch), Bartho Shett (Ken Daly) & Carn (Mr. Sark) eagerly wait to see the possible action unfold near the 2 hostages. There will be ear plugging, tears and more of Blaine’s ads!",
+      "description": "Whispers are used as the gang finally stumbles upon the collector’s control room. While figuring out what their next move will be, Amarth Amon (Brian Posehn) & Mildred Maxton (Sarah Guzzardo) surprise each other by switching roles and Blackee Green (Blaine Capatch), Bartho Shett (Ken Daly) & Carn (Mr. Sark) eagerly wait to see the possible action unfold near the 2 hostages. There will be ear plugging and tears!",
       "url": "https://www.earwolf.com/episode/the-control-room/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "Q70Ino5voNA",
@@ -289,7 +306,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 18,
       "title": "Finish The Fight!",
       "date": "March 27, 2013",
-      "description": "The heat has finally gotten to our heros as they continue their heated battle against the remaining red robed collectors and clockwork men. Will they be able to cleave their way to victory? What happened to Sparklett? How much charisma does Blaine have? Listen to find out these answers and more! Plus, a special guest shows up for a segment called Dwarfaoke! This episode is brought to you by Calvin and Klein.",
+      "description": "The heat has finally gotten to our heros as they continue their heated battle against the remaining red robed collectors and clockwork men. Will they be able to cleave their way to victory? What happened to Sparklett? How much charisma does Blaine have? Listen to find out these answers and more! Plus, a special guest shows up for a segment called Dwarfaoke!",
       "url": "https://www.earwolf.com/episode/finish-the-fight/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "dnssw3jHG2M",
@@ -791,7 +808,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 48,
       "title": "Priest of Judas",
       "date": "October 30, 2013",
-      "description": "Brian is back and this time he means business. Creeping out of the shadows is Damien Wormwood Darkomen, a mysterious being from Melevania. Will he help our heroes in their quest to finally capture the old necromancer? Or does he have other intentions? Tune in to find out! Also, a new friend drops by!\n\nGuests",
+      "description": "Brian is back and this time he means business. Creeping out of the shadows is Damien Wormwood Darkomen, a mysterious being from Melevania. Will he help our heroes in their quest to finally capture the old necromancer? Or does he have other intentions? Tune in to find out! Also, a new friend drops by!",
       "url": "https://www.earwolf.com/episode/priest-of-judas/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "GEHSAnTePfw",
@@ -807,7 +824,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 49,
       "title": "Battle Bot",
       "date": "November 6, 2013",
-      "description": "Last time we met with our adventurers they were trapped on a ship which was slowly tumbling toward the sun after finding the old necromancer’s bed chambers. To make matters worse, they accidentally activated a giant clockwork guard as they scoured the room. Will Dave Anthony be able to help them defeat this bot? You’ll have to tune in to find out! Plus, the gang goes down memory lane as they talk about their Halo LAN party days!\n\nGuests",
+      "description": "Last time we met with our adventurers they were trapped on a ship which was slowly tumbling toward the sun after finding the old necromancer’s bed chambers. To make matters worse, they accidentally activated a giant clockwork guard as they scoured the room. Will Dave Anthony be able to help them defeat this bot? You’ll have to tune in to find out! Plus, the gang goes down memory lane as they talk about their Halo LAN party days!",
       "url": "https://www.earwolf.com/episode/battle-bot/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "peF41Qs_OSw",
@@ -1077,7 +1094,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 65,
       "title": "The Cavern Explosion",
       "date": "March 5, 2014",
-      "description": "The moment of truth is upon us. We join our heroes as they’re mere moments before a potentially fatal explosion deep within the cavern inhabited by the man rats. How will they prepare for the blast? Will they survive? Is this truly the end? Tune in to find out!\n\nThis episode is sponsored by Squarespace . Use the offer code BATTLE for a free trial.",
+      "description": "The moment of truth is upon us. We join our heroes as they’re mere moments before a potentially fatal explosion deep within the cavern inhabited by the man rats. How will they prepare for the blast? Will they survive? Is this truly the end? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/the-cavern-explosion/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "BZ5oi_TAqQo",
@@ -1094,7 +1111,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 66,
       "title": "A New Awakening",
       "date": "March 12, 2014",
-      "description": "After last week’s life changing episode, we check in to see what fate has chosen for our heroes. Spoiler alert: rats are involved.\n\nThis episode is sponsored by Hulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.",
+      "description": "After last week’s life changing episode, we check in to see what fate has chosen for our heroes. Spoiler alert: rats are involved.",
       "url": "https://www.earwolf.com/episode/a-new-awakening/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "HaQVMzu9PyI",
@@ -1109,7 +1126,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 67,
       "title": "Rat Trap",
       "date": "March 19, 2014",
-      "description": "Covered in melted cheese is how we find our heroes now that they’ve been turned into rats. Will they find out who did this to them? Will they find out what happened to Sir Richard? Can they revert back to their old selves? Tune in to find out!\n\nThis episode is sponsored by Hulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.",
+      "description": "Covered in melted cheese is how we find our heroes now that they’ve been turned into rats. Will they find out who did this to them? Will they find out what happened to Sir Richard? Can they revert back to their old selves? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/rat-trap/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "5xfwNPfmCbU",
@@ -1124,7 +1141,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 68,
       "title": "Gnasher Poison",
       "date": "March 26, 2014",
-      "description": "After leveling up, the gang is one step closer to returning to their former selves as they await to receive a special poison from Bruce the rat that will help them defeat Gnasher the dog. Will they succeed? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.\n\nAMC’s Turn. Tune in for the premiere on Sunday April 6, 9/8c on AMC",
+      "description": "After leveling up, the gang is one step closer to returning to their former selves as they await to receive a special poison from Bruce the rat that will help them defeat Gnasher the dog. Will they succeed? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/gnasher-poison/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "bKMYnIwqJrw",
@@ -1139,7 +1156,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 69,
       "title": "The Stakeout",
       "date": "April 2, 2014",
-      "description": "With the new found ability to be invisible, the gang keep an eye on the deadly Gnasher to see if it falls to its death after drinking from its poisoned water bowl. Will the dog meet its demise? Where is that faint harp noise coming from? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox. Go to www.naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nAMC’s Turn. Tune in for the premiere on Sunday April 6, 9/8c on AMC\n\nVEEP: Tune into the season 3 premiere on Sunday, April 6th. 10:30/9:30c on HBO",
+      "description": "With the new found ability to be invisible, the gang keep an eye on the deadly Gnasher to see if it falls to its death after drinking from its poisoned water bowl. Will the dog meet its demise? Where is that faint harp noise coming from? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/the-stakeout/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "_ecnpHYGmSg",
@@ -1154,7 +1171,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 70,
       "title": "The Kitchen Caper",
       "date": "April 9, 2014",
-      "description": "The rat pack has found themselves in the kitchen as they are onto their next mission to poison the Shaman of the Man Rats. Will they able to finally break the curse? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus: Go to Huluplus.com/nerd for a free 2 week trial.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "The rat pack has found themselves in the kitchen as they are onto their next mission to poison the Shaman of the Man Rats. Will they able to finally break the curse? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/the-kitchen-caper/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "kvWteyzFCqU",
@@ -1169,7 +1186,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 71,
       "title": "Dwarves vs. Man Rats",
       "date": "April 16, 2014",
-      "description": "With the curse lifted, the gang help the dwarves in a battle against the Man Rats that kept them captive. Spoiler alert: These Man Rats are going to get the shit kicked out of them.\n\nThis episode is sponsored by:\n\nSquarespace: Use offer code DIESEL for 10% off and a free trial.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "With the curse lifted, the gang help the dwarves in a battle against the Man Rats that kept them captive. Spoiler alert: These Man Rats are going to get the shit kicked out of them.",
       "url": "https://www.earwolf.com/episode/dwarves-vs-man-rats/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "CxTg0WDcZnM",
@@ -1184,7 +1201,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 72,
       "title": "Heading Down To Glinishmore",
       "date": "April 23, 2014",
-      "description": "Mildred (Sarah Guzzardo) is back to join the gang as they exit the mines and finally make their way to the beautiful and bustling town of Glinishmore. Will the town be entirely comprised of clones? Tune in to find out!\n\nThis episode is sponsored by:\n\nBombfell – Go to bombfell.com/nerd for free shipping on custom stylist picked clothes and pay for the clothes you want to keep\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.",
+      "description": "Mildred (Sarah Guzzardo) is back to join the gang as they exit the mines and finally make their way to the beautiful and bustling town of Glinishmore. Will the town be entirely comprised of clones? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/heading-down-to-glinishmore/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "18DqTopnF8Q",
@@ -1199,7 +1216,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 73,
       "title": "Space Ship Attack",
       "date": "April 30, 2014",
-      "description": "The gang has made their way to the center of the town of Glinishmore but something isn’t right. A space ship has landed in the middle of town and a crystal attached to it is taking the souls of the town folk. Could this be the final battle against the Old Man? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nShari’s Berries : Use offer code POKER for a special Mother’s Day special.\n\nBombfell – Go to bombfell.com/nerd for free shipping on custom stylist picked clothes and pay for the clothes you want to keep",
+      "description": "The gang has made their way to the center of the town of Glinishmore but something isn’t right. A space ship has landed in the middle of town and a crystal attached to it is taking the souls of the town folk. Could this be the final battle against the Old Man? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/space-ship-attack/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": "xRKK00K5U1Y",
@@ -1215,7 +1232,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 74,
       "title": "New Beginning",
       "date": "May 7, 2014",
-      "description": "Join the Nerd Poker gang as they bid Sark farewell as their DM, welcome Blaine “Blackie Green” Capatch as their new DM, and roll new characters for their new D&D adventure!\n\nThis episode is sponsored by:\n\nCards Against Humanity\n\nShari’s Berries : Use offer code POKER for a special Mother’s Day special.\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.",
+      "description": "Join the Nerd Poker gang as they bid Sark farewell as their DM, welcome Blaine “Blackie Green” Capatch as their new DM, and roll new characters for their new D&D adventure!",
       "url": "https://www.earwolf.com/episode/new-beginning/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1224,7 +1241,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 75,
       "title": "A Good Ol’ Tavern Brawl",
       "date": "May 14, 2014",
-      "description": "We follow grave digger Dag Darkomen (Brian Posehn), illusionist extraordinaire Houg Denning (Ken Daly), and elusive thief Lyra (Sarah Guzzardo) as they battle a couple of drunks during an open mic in a tavern headed by Lid (Blaine Capatch) on this week’s Nerd Poker! Plus, Gerry Duggan returns to roll up a new character!\n\nThis episode is sponsored by:\n\nSquarespace : Use offer code DIESEL for 10% off and a free trial.\n\nBombfell – Go to bombfell.com/nerd for free shipping on custom stylist picked clothes and pay for the clothes you want to keep",
+      "description": "We follow grave digger Dag Darkomen (Brian Posehn), illusionist extraordinaire Houg Denning (Ken Daly), and elusive thief Lyra (Sarah Guzzardo) as they battle a couple of drunks during an open mic in a tavern headed by Lid (Blaine Capatch) on this week’s Nerd Poker! Plus, Gerry Duggan returns to roll up a new character!",
       "url": "https://www.earwolf.com/episode/a-good-ol-tavern-brawl/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1233,7 +1250,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 76,
       "title": "On the Run",
       "date": "May 21, 2014",
-      "description": "After the open mic brawl ended in death, Dag, Houg, Lyra, and Winter make their escape. Will they lose the angry mob or will they be tracked down by the mysterious young kid & his dog? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "After the open mic brawl ended in death, Dag, Houg, Lyra, and Winter make their escape. Will they lose the angry mob or will they be tracked down by the mysterious young kid & his dog? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/on-the-run/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1242,7 +1259,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 77,
       "title": "Into the Woods",
       "date": "May 28, 2014",
-      "description": "It’s time for Dag, Houg, Lyra, and Winter to lay low for a while since they are being hunted for murder. The gang escape from the city and find their way into some woods. Listen in to find out what mysteries lie as they travel deeper into the woods.\n\nThis episode is sponsored by:\n\nLoot Crate: A monthly subscription that delivers crates of awesome to geeks & gamers. Go to www.lootcrate.com/nerpoker and enter NERDPOKER to save 10% off any subscription plan.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "It’s time for Dag, Houg, Lyra, and Winter to lay low for a while since they are being hunted for murder. The gang escape from the city and find their way into some woods. Listen in to find out what mysteries lie as they travel deeper into the woods.",
       "url": "https://www.earwolf.com/episode/into-the-woods/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1251,7 +1268,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 78,
       "title": "Into the Woods 2: Deeper & Darker",
       "date": "June 4, 2014",
-      "description": "Dag, Houg, Lyra, and Winter had a run in with some cops on horseback so they decide to continue to travel deeper into the woods. Suddenly, the bushes rustle and darts fly by in their direction. Have they stumbled upon someone’s home? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.\n\nSquarespace : Use offer code DIESEL for 10% off and a free trial.",
+      "description": "Dag, Houg, Lyra, and Winter had a run in with some cops on horseback so they decide to continue to travel deeper into the woods. Suddenly, the bushes rustle and darts fly by in their direction. Have they stumbled upon someone’s home? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/into-the-woods-2-deeper-darker/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1260,7 +1277,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 79,
       "title": "The Roc",
       "date": "June 11, 2014",
-      "description": "Things aren’t looking so good for Dag, Houg, Lyra, and Winter after a giant roc snatches them up into the sky. The roc then takes them to its nest above a mountain. Will the gang become bird food? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "Things aren’t looking so good for Dag, Houg, Lyra, and Winter after a giant roc snatches them up into the sky. The roc then takes them to its nest above a mountain. Will the gang become bird food? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/the-roc/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1269,7 +1286,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 80,
       "title": "D&Darping",
       "date": "June 18, 2014",
-      "description": "Dag, Houg, Lyra, and Winter have escaped from the clutches of the roc and found themselves in an abandoned church atop of a mountain. What will they find inside? Plus, a very special friend joins the gang on their adventure!\n\nThis episode is sponsored by:\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.",
+      "description": "Dag, Houg, Lyra, and Winter have escaped from the clutches of the roc and found themselves in an abandoned church atop of a mountain. What will they find inside? Plus, a very special friend joins the gang on their adventure!",
       "url": "https://www.earwolf.com/episode/ddarping/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1278,7 +1295,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 81,
       "title": "Through the Church",
       "date": "June 25, 2014",
-      "description": "Dag, Houg, Lyra, and Winter continue to explore the church they’ve found themselves in but have some unwanted visitors. It’s time for the gang to kick in some skeleton skulls!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nTry Audio Books: Go to www.tryaudiobooks.com/nerd for a free audio book.",
+      "description": "Dag, Houg, Lyra, and Winter continue to explore the church they’ve found themselves in but have some unwanted visitors. It’s time for the gang to kick in some skeleton skulls!",
       "url": "https://www.earwolf.com/episode/through-the-church/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1287,7 +1304,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 82,
       "title": "Kotter Talk",
       "date": "July 2, 2014",
-      "description": "Our righteous adventurers stared down and dispatched a wave of creepy skeletons on the mountain top monastery. Now they’ll take a breather and have themselves a chat about important things like Welcome Back, Kotter before they continue on their journey!\n\nThis episode is sponsored by:\n\nCards Against Humanity",
+      "description": "Our righteous adventurers stared down and dispatched a wave of creepy skeletons on the mountain top monastery. Now they’ll take a breather and have themselves a chat about important things like Welcome Back, Kotter before they continue on their journey!",
       "url": "https://www.earwolf.com/episode/kotter-talk/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1296,7 +1313,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 83,
       "title": "Skeleton Mass",
       "date": "July 9, 2014",
-      "description": "Dag, Houg, Lyra, and Winter stumble upon the skeletons in the middle of a weird church service complete with chanting and staring at a rainbow colored altar. Will they distract them and move along or will they catch their attention and fight? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+      "description": "Dag, Houg, Lyra, and Winter stumble upon the skeletons in the middle of a weird church service complete with chanting and staring at a rainbow colored altar. Will they distract them and move along or will they catch their attention and fight? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/skeleton-mass/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1314,7 +1331,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 85,
       "title": "Bugbears Approach",
       "date": "July 23, 2014",
-      "description": "While up in the trees, the gang notices a couple of Bugbears heading their direction. Could they be friendly? Will they the gang stay quiet & let them pass or will they top stab these monsters? Tune in to find out what happens!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nSquarespace : Use offer code DIESEL for 10% off and a free trial.",
+      "description": "While up in the trees, the gang notices a couple of Bugbears heading their direction. Could they be friendly? Will they the gang stay quiet & let them pass or will they top stab these monsters? Tune in to find out what happens!",
       "url": "https://www.earwolf.com/episode/bugbears-approach/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1323,7 +1340,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 86,
       "title": "We Didn’t Land on the Roc",
       "date": "July 30, 2014",
-      "description": "As the gang waits for the Roc to return, they go through the loot they’ve retrieved from the skeletons. They’ll score a sweet dagger, a mysterious crystal ball and much more!\n\nThis episode is sponsored by Cards Against Humanity .",
+      "description": "As the gang waits for the Roc to return, they go through the loot they’ve retrieved from the skeletons. They’ll score a sweet dagger, a mysterious crystal ball and much more!",
       "url": "https://www.earwolf.com/episode/we-didnt-land-on-the-roc/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1332,7 +1349,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 87,
       "title": "TV Married",
       "date": "August 6, 2014",
-      "description": "This week the gang & special guest Steve Agee discusses the etiquette of cosplay, the chivalry of Henry Rollins, and runs afoul of car sized fish & multiple Chuck Mangione attacks.\n\nThis episode is sponsored by:\n\nThe Art of Charm Podcast: Go to www.aocpodcast.com/nerdpoker to start taking things to the next level!\n\nAudible: Listen to your favorite audiobooks and stand up specials ON THE GO. Go to www.audiblepodcast.com/nerdpoker for a free audiobook and 30-day free trial!\n\nFreshBooks: The easy cloud accounting solution helping millions of small business owners save time invoicing and get paid faster. Go to www.getfreshbooks.com and enter NERD POKER in the “How Did You Hear About Us” section to start your free trial today!\n\nGuests",
+      "description": "This week the gang & special guest Steve Agee discusses the etiquette of cosplay, the chivalry of Henry Rollins, and runs afoul of car sized fish & multiple Chuck Mangione attacks.",
       "url": "https://www.earwolf.com/episode/tv-married/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1341,7 +1358,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 88,
       "title": "Shooting Fish With A Barrel",
       "date": "August 13, 2014",
-      "description": "Just when they thought they were out of the water and began to relax to the sounds of Chuck Mangione, wooden sea robots approach our gang of heroes. Now they await the return of the Roc and battle some seabots with the help of their good friend Steve Agee!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nSquarespace : Use offer code DIESEL for 10% off and a free trial.\n\nGuests",
+      "description": "Just when they thought they were out of the water and began to relax to the sounds of Chuck Mangione, wooden sea robots approach our gang of heroes. Now they await the return of the Roc and battle some seabots with the help of their good friend Steve Agee!",
       "url": "https://www.earwolf.com/episode/shooting-fish-with-a-barrel/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1350,7 +1367,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 89,
       "title": "Uncle Giggle’s Haunted Mansion",
       "date": "August 22, 2014",
-      "description": "We fade away from the main quest for a bit as special guest Dave Anthony sits in for Gerry. The gang finds out that Houg Denning’s uncle Giggles has left his entire fortune to Houg but there is a catch. Houg, Dag, and Winter must spend the night in Uncle Giggle’s Haunted Mansion in order to get it. Tune in to find out if there’s any g-g-g-g-ghosts!\n\nGuests",
+      "description": "We fade away from the main quest for a bit as special guest Dave Anthony sits in for Gerry. The gang finds out that Houg Denning’s uncle Giggles has left his entire fortune to Houg but there is a catch. Houg, Dag, and Winter must spend the night in Uncle Giggle’s Haunted Mansion in order to get it. Tune in to find out if there’s any g-g-g-g-ghosts!",
       "url": "https://www.earwolf.com/episode/uncle-giggles-haunted-mansion/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1377,7 +1394,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 92,
       "title": "Suck It With Your Mandibles",
       "date": "September 10, 2014",
-      "description": "This week, after VERY SHORT donor & Chuck Mangione segments, special guest Dan Telfer & the gang continues down the path into night. They run afoul of Cadillac, Horse & Hearse sized gold ants and the elusive actor who played JFK. Will the gang spider climb to safety in the trees? Or, regular climb?\n\nGuests",
+      "description": "This week, after VERY SHORT donor & Chuck Mangione segments, special guest Dan Telfer & the gang continues down the path into night. They run afoul of Cadillac, Horse & Hearse sized gold ants and the elusive actor who played JFK. Will the gang spider climb to safety in the trees? Or, regular climb?",
       "url": "https://www.earwolf.com/episode/suck-it-with-your-mandibles/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1386,7 +1403,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 93,
       "title": "Eye of the River of Ants",
       "date": "September 17, 2014",
-      "description": "After a quick Guich Koock refresher, special guest Dan Telfer returns to join the gang as they continue to evade the colossal ants. They finally gain momentum and move forward until they hit giant staircases. Being cornered by the golden horse ants, will they climb the steps? And what might they find on the other side?\n\nGuests",
+      "description": "After a quick Guich Koock refresher, special guest Dan Telfer returns to join the gang as they continue to evade the colossal ants. They finally gain momentum and move forward until they hit giant staircases. Being cornered by the golden horse ants, will they climb the steps? And what might they find on the other side?",
       "url": "https://www.earwolf.com/episode/eye-of-the-river-of-ants/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1395,7 +1412,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 94,
       "title": "Let Him Use His Illusion!",
       "date": "September 24, 2014",
-      "description": "Steve Agee is back to take on the role of Winter all while the gang figure out what to do about the two red giants with swords in their sight. Houg Denning casts an illusion of yet another giant and awaits to see how the giants respond.\n\nGuests",
+      "description": "Steve Agee is back to take on the role of Winter all while the gang figure out what to do about the two red giants with swords in their sight. Houg Denning casts an illusion of yet another giant and awaits to see how the giants respond.",
       "url": "https://www.earwolf.com/episode/let-him-use-his-illusion/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1404,7 +1421,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 95,
       "title": "Goblin Wieners",
       "date": "October 1, 2014",
-      "description": "Steve Agee & the gang encounter a couple of reddish goblins on their journey. Lyra decides to disguise herself as a goblin in order to see what their deal is. Are they friends or foes? Tune in to find out!\n\nGuests",
+      "description": "Steve Agee & the gang encounter a couple of reddish goblins on their journey. Lyra decides to disguise herself as a goblin in order to see what their deal is. Are they friends or foes? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/goblin-wieners/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1413,7 +1430,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 96,
       "title": "Sweet Potatoes",
       "date": "October 8, 2014",
-      "description": "Special guests Dan Telfer & Rick Remender sit in for Lyra & Winter on this week’s episode of Nerd Poker! We join our heroes as they talk with a red giant and learn about the history of the colorful islands inhabited by other giants that surround them.\n\nGuests",
+      "description": "Special guests Dan Telfer & Rick Remender sit in for Lyra & Winter on this week’s episode of Nerd Poker! We join our heroes as they talk with a red giant and learn about the history of the colorful islands inhabited by other giants that surround them.",
       "url": "https://www.earwolf.com/episode/sweet-potatoes/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1422,7 +1439,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 97,
       "title": "A Butt Goes Forever",
       "date": "October 15, 2014",
-      "description": "Friends of the show Dan Telfer & Rick Remender are back taking on the roles of Lyra & Winter on this week’s episode of Nerd Poker! Our nerds had a little altercation with a red giant which left him all cut up. After looting the giant’s body & a brief chat about dildos, they head off to sneak to the docks to continue their travels!\n\nGuests",
+      "description": "Friends of the show Dan Telfer & Rick Remender are back taking on the roles of Lyra & Winter on this week’s episode of Nerd Poker! Our nerds had a little altercation with a red giant which left him all cut up. After looting the giant’s body & a brief chat about dildos, they head off to sneak to the docks to continue their travels!",
       "url": "https://www.earwolf.com/episode/a-butt-goes-forever/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1431,7 +1448,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 98,
       "title": "You’re Achillesing Me Larry",
       "date": "October 22, 2014",
-      "description": "Steve Agee is back for more and this time he brings his sexy radio voice. Steve joins the gang as they are in a tree preparing to attack two battle ready red giants. Hold your sneezes, bring the red sauce, and get ready for a fight for the ages!\n\nGuests",
+      "description": "Steve Agee is back for more and this time he brings his sexy radio voice. Steve joins the gang as they are in a tree preparing to attack two battle ready red giants. Hold your sneezes, bring the red sauce, and get ready for a fight for the ages!",
       "url": "https://www.earwolf.com/episode/youre-achillesing-me-larry/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1440,7 +1457,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 99,
       "title": "Dead Red",
       "date": "October 29, 2014",
-      "description": "With one red giant out of the way, the gang still has another giant red dude to deal with and he’s pissed.\n\nGuests",
+      "description": "With one red giant out of the way, the gang still has another giant red dude to deal with and he’s pissed.",
       "url": "https://www.earwolf.com/episode/dead-red/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1449,7 +1466,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 100,
       "title": "Tainted Candy",
       "date": "November 5, 2014",
-      "description": "Brian, Blaine, Ken, and special friend Steve Agee battle all types of evil, including song copyright litigation.\n\nGuests",
+      "description": "Brian, Blaine, Ken, and special friend Steve Agee battle all types of evil, including song copyright litigation.",
       "url": "https://www.earwolf.com/episode/tainted-candy/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1458,7 +1475,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 101,
       "title": "Crashing Through the Woods",
       "date": "November 12, 2014",
-      "description": "Brian, Blaine, Ken, and special friend Steve Agee crash through the woods as they continue fighting off red giants that appear in their path.\n\nGuests",
+      "description": "Brian, Blaine, Ken, and special friend Steve Agee crash through the woods as they continue fighting off red giants that appear in their path.",
       "url": "https://www.earwolf.com/episode/crashing-through-the-woods/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1467,7 +1484,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 102,
       "title": "Wave that Pajuvi",
       "date": "November 19, 2014",
-      "description": "Dan Telfer and Rick Remender are back as they join the gang in their journey to escape the red giants. They conjure up a red lady giant as a distraction as they run toward the docks.\n\nGuests",
+      "description": "Dan Telfer and Rick Remender are back as they join the gang in their journey to escape the red giants. They conjure up a red lady giant as a distraction as they run toward the docks.",
       "url": "https://www.earwolf.com/episode/wave-that-pajuvi/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1476,7 +1493,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 103,
       "title": "Whamdango!",
       "date": "November 26, 2014",
-      "description": "Dan Telfer, Rick Remender, and the gang take some cover under a stoop after their battle with a giant rat. Now they figure out what their plan is as they are surrounded by giants of different colors.\n\nGuests",
+      "description": "Dan Telfer, Rick Remender, and the gang take some cover under a stoop after their battle with a giant rat. Now they figure out what their plan is as they are surrounded by giants of different colors.",
       "url": "https://www.earwolf.com/episode/whamdango/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1485,7 +1502,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 104,
       "title": "Trace Ya Later",
       "date": "December 3, 2014",
-      "description": "Steve Agee & Dan Telfer are here to stay as they join the Nerd Poker gang officially! This time around the gang decide to either fend off some blue giants or make their way to the docks.\n\nGuests",
+      "description": "Steve Agee & Dan Telfer are here to stay as they join the Nerd Poker gang officially! This time around the gang decide to either fend off some blue giants or make their way to the docks.",
       "url": "https://www.earwolf.com/episode/trace-ya-later/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1494,7 +1511,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 105,
       "title": "Over the Wall",
       "date": "December 10, 2014",
-      "description": "The gang climbs over a wall that leads them to a D&D style Beverly Hills neighborhood as they continue to evade giants.\n\nGuests",
+      "description": "The gang climbs over a wall that leads them to a D&D style Beverly Hills neighborhood as they continue to evade giants.",
       "url": "https://www.earwolf.com/episode/over-the-wall/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1503,7 +1520,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 106,
       "title": "Shrimp Curtains",
       "date": "December 17, 2014",
-      "description": "In the middle of a battle against some red giant dogs, the gang must choose whether they will stick around or find a place to lay low.\n\nGuests",
+      "description": "In the middle of a battle against some red giant dogs, the gang must choose whether they will stick around or find a place to lay low.",
       "url": "https://www.earwolf.com/episode/shrimp-curtains/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1512,7 +1529,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 107,
       "title": "Sleeping Mario",
       "date": "December 24, 2014",
-      "description": "It’s beginning to look a lot like Christmas, everywhere you go. Take a look at the red & green giants with Blaine, Ken, Steve, Dan, and Brian. Join them as they slay, everything in their way. Won’t you join the Nerd Poker gang this Christmas day?\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker to save on some delicious snacks.\n\nGuests",
+      "description": "It’s beginning to look a lot like Christmas, everywhere you go. Take a look at the red & green giants with Blaine, Ken, Steve, Dan, and Brian. Join them as they slay, everything in their way. Won’t you join the Nerd Poker gang this Christmas day?",
       "url": "https://www.earwolf.com/episode/sleeping-mario/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1584,7 +1601,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 115,
       "title": "Tying the Rope",
       "date": "February 18, 2015",
-      "description": "Cave exploring is the path the gang chooses to take after they’ve finished battling an electric tree octopus. Will they find something living deep within these caves? Listen to find out!\n\nGuests",
+      "description": "Cave exploring is the path the gang chooses to take after they’ve finished battling an electric tree octopus. Will they find something living deep within these caves? Listen to find out!",
       "url": "https://www.earwolf.com/episode/tying-the-rope/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1593,7 +1610,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 116,
       "title": "Blue Worm",
       "date": "February 25, 2015",
-      "description": "Rick Remender is back to join the gang as they rest at the base of a cliff when suddenly a blue worm begins to attack Dag. What is this hill worm? Will the gang find more? Why did Wolfman Jack insist on using checks at Tower Records years ago? Tune in to find out!\n\nGuests",
+      "description": "Rick Remender is back to join the gang as they rest at the base of a cliff when suddenly a blue worm begins to attack Dag. What is this hill worm? Will the gang find more? Why did Wolfman Jack insist on using checks at Tower Records years ago? Tune in to find out!",
       "url": "https://www.earwolf.com/episode/blue-worm/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1800,7 +1817,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 139,
       "title": "Not Before I Get A Rubbing!",
       "date": "August 19, 2015",
-      "description": "New special guest friend Thomas Middleditch joins the gang to play the role of Winter! When we last left our heroes, they were in the middle of knocking giants off of giant birds in the desert and now they are left with one more hawk high up above. They’re on the offensive and then are getting outta there!\n\nGuests",
+      "description": "New special guest friend Thomas Middleditch joins the gang to play the role of Winter! When we last left our heroes, they were in the middle of knocking giants off of giant birds in the desert and now they are left with one more hawk high up above. They’re on the offensive and then are getting outta there!",
       "url": "https://www.earwolf.com/episode/not-before-i-get-a-rubbing/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1809,7 +1826,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 140,
       "title": "Andrew the Magic Carpet",
       "date": "August 26, 2015",
-      "description": "New friend Thomas Middleditch returns this week to join our heroes as they depart from the desert and head West atop of Andrew the Magic Carpet!\n\nGuests",
+      "description": "New friend Thomas Middleditch returns this week to join our heroes as they depart from the desert and head West atop of Andrew the Magic Carpet!",
       "url": "https://www.earwolf.com/episode/andrew-the-magic-carpet/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1854,7 +1871,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 145,
       "title": "Moon Festival",
       "date": "September 30, 2015",
-      "description": "New special guest friend/Metalocalypse creator Brendon Small joins the gang this week on Nerd Poker! In an alternate scenario, Nausica has sacrificed herself and has transported Dag, Houg, and Winter to a rural town in which the Moon Festival has begun complete with a magic show where they meet a new character by the name of Elzid Falcon-Crow.\n\nGuests",
+      "description": "New special guest friend/Metalocalypse creator Brendon Small joins the gang this week on Nerd Poker! In an alternate scenario, Nausica has sacrificed herself and has transported Dag, Houg, and Winter to a rural town in which the Moon Festival has begun complete with a magic show where they meet a new character by the name of Elzid Falcon-Crow.",
       "url": "https://www.earwolf.com/episode/moon-festival/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1872,7 +1889,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 147,
       "title": "Work That Dagger Like a Stick Shift",
       "date": "October 14, 2015",
-      "description": "Continuing last week’s campaign, our mismatched heroes encounter shuddering shriveling hands, furry slugs with too hard hugs, and a possible game of 52 card pickup!\n\nGuests",
+      "description": "Continuing last week’s campaign, our mismatched heroes encounter shuddering shriveling hands, furry slugs with too hard hugs, and a possible game of 52 card pickup!",
       "url": "https://www.earwolf.com/episode/work-that-dagger-like-a-stick-shift/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -1881,7 +1898,7 @@ window.NERD_POKER_DATA = {
       "episodeNumber": 148,
       "title": "Pleasured by Fairies",
       "date": "October 21, 2015",
-      "description": "Brendon Small returns once again! Join us on Nerd Poker to find out where this tower of gears leads, which prisoners should be freed, and what to do if you find yourself briefly deaf.\n\nDon’t forget to pick up Dan’s album “Ocean of Panic,” out now!\n\nGuests",
+      "description": "Brendon Small returns once again! Join us on Nerd Poker to find out where this tower of gears leads, which prisoners should be freed, and what to do if you find yourself briefly deaf.",
       "url": "https://www.earwolf.com/episode/pleasured-by-fairies/",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJvFw7n0z2rkqlnXIRXPfvyRQPh02MzqGHY4Susn0aNg&s",
       "videoId": ""
@@ -2232,7 +2249,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep014-the-control-room",
           "title": "The Control Room",
           "date": "February 27, 2013",
-          "description": "Whispers are used as the gang finally stumbles upon the collector’s control room. While figuring out what their next move will be, Amarth Amon (Brian Posehn) & Mildred Maxton (Sarah Guzzardo) surprise each other by switching roles and Blackee Green (Blaine Capatch), Bartho Shett (Ken Daly) & Carn (Mr. Sark) eagerly wait to see the possible action unfold near the 2 hostages. There will be ear plugging, tears and more of Blaine’s ads!",
+          "description": "Whispers are used as the gang finally stumbles upon the collector’s control room. While figuring out what their next move will be, Amarth Amon (Brian Posehn) & Mildred Maxton (Sarah Guzzardo) surprise each other by switching roles and Blackee Green (Blaine Capatch), Bartho Shett (Ken Daly) & Carn (Mr. Sark) eagerly wait to see the possible action unfold near the 2 hostages. There will be ear plugging and tears!",
           "orderLabel": "Nerd Poker #14",
           "segments": [
             {
@@ -2317,7 +2334,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep018-finish-the-fight",
           "title": "Finish The Fight!",
           "date": "March 27, 2013",
-          "description": "The heat has finally gotten to our heros as they continue their heated battle against the remaining red robed collectors and clockwork men. Will they be able to cleave their way to victory? What happened to Sparklett? How much charisma does Blaine have? Listen to find out these answers and more! Plus, a special guest shows up for a segment called Dwarfaoke! This episode is brought to you by Calvin and Klein.",
+          "description": "The heat has finally gotten to our heros as they continue their heated battle against the remaining red robed collectors and clockwork men. Will they be able to cleave their way to victory? What happened to Sparklett? How much charisma does Blaine have? Listen to find out these answers and more! Plus, a special guest shows up for a segment called Dwarfaoke!",
           "orderLabel": "Nerd Poker #18",
           "segments": [
             {
@@ -2969,7 +2986,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep048-priest-of-judas",
           "title": "Priest of Judas",
           "date": "October 30, 2013",
-          "description": "Brian is back and this time he means business. Creeping out of the shadows is Damien Wormwood Darkomen, a mysterious being from Melevania. Will he help our heroes in their quest to finally capture the old necromancer? Or does he have other intentions? Tune in to find out! Also, a new friend drops by!\n\nGuests",
+          "description": "Brian is back and this time he means business. Creeping out of the shadows is Damien Wormwood Darkomen, a mysterious being from Melevania. Will he help our heroes in their quest to finally capture the old necromancer? Or does he have other intentions? Tune in to find out! Also, a new friend drops by!",
           "orderLabel": "Nerd Poker #48",
           "segments": [
             {
@@ -2990,7 +3007,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep049-battle-bot",
           "title": "Battle Bot",
           "date": "November 6, 2013",
-          "description": "Last time we met with our adventurers they were trapped on a ship which was slowly tumbling toward the sun after finding the old necromancer’s bed chambers. To make matters worse, they accidentally activated a giant clockwork guard as they scoured the room. Will Dave Anthony be able to help them defeat this bot? You’ll have to tune in to find out! Plus, the gang goes down memory lane as they talk about their Halo LAN party days!\n\nGuests",
+          "description": "Last time we met with our adventurers they were trapped on a ship which was slowly tumbling toward the sun after finding the old necromancer’s bed chambers. To make matters worse, they accidentally activated a giant clockwork guard as they scoured the room. Will Dave Anthony be able to help them defeat this bot? You’ll have to tune in to find out! Plus, the gang goes down memory lane as they talk about their Halo LAN party days!",
           "orderLabel": "Nerd Poker #49",
           "segments": [
             {
@@ -3340,7 +3357,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep065-the-cavern-explosion",
           "title": "The Cavern Explosion",
           "date": "March 5, 2014",
-          "description": "The moment of truth is upon us. We join our heroes as they’re mere moments before a potentially fatal explosion deep within the cavern inhabited by the man rats. How will they prepare for the blast? Will they survive? Is this truly the end? Tune in to find out!\n\nThis episode is sponsored by Squarespace . Use the offer code BATTLE for a free trial.",
+          "description": "The moment of truth is upon us. We join our heroes as they’re mere moments before a potentially fatal explosion deep within the cavern inhabited by the man rats. How will they prepare for the blast? Will they survive? Is this truly the end? Tune in to find out!",
           "orderLabel": "Nerd Poker #65",
           "segments": [
             {
@@ -3362,7 +3379,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep066-a-new-awakening",
           "title": "A New Awakening",
           "date": "March 12, 2014",
-          "description": "After last week’s life changing episode, we check in to see what fate has chosen for our heroes. Spoiler alert: rats are involved.\n\nThis episode is sponsored by Hulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.",
+          "description": "After last week’s life changing episode, we check in to see what fate has chosen for our heroes. Spoiler alert: rats are involved.",
           "orderLabel": "Nerd Poker #66",
           "segments": [
             {
@@ -3382,7 +3399,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep067-rat-trap",
           "title": "Rat Trap",
           "date": "March 19, 2014",
-          "description": "Covered in melted cheese is how we find our heroes now that they’ve been turned into rats. Will they find out who did this to them? Will they find out what happened to Sir Richard? Can they revert back to their old selves? Tune in to find out!\n\nThis episode is sponsored by Hulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.",
+          "description": "Covered in melted cheese is how we find our heroes now that they’ve been turned into rats. Will they find out who did this to them? Will they find out what happened to Sir Richard? Can they revert back to their old selves? Tune in to find out!",
           "orderLabel": "Nerd Poker #67",
           "segments": [
             {
@@ -3402,7 +3419,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep068-gnasher-poison",
           "title": "Gnasher Poison",
           "date": "March 26, 2014",
-          "description": "After leveling up, the gang is one step closer to returning to their former selves as they await to receive a special poison from Bruce the rat that will help them defeat Gnasher the dog. Will they succeed? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus. Go to www.huluplus.com/nerd for an extended 2 week free trial.\n\nAMC’s Turn. Tune in for the premiere on Sunday April 6, 9/8c on AMC",
+          "description": "After leveling up, the gang is one step closer to returning to their former selves as they await to receive a special poison from Bruce the rat that will help them defeat Gnasher the dog. Will they succeed? Tune in to find out!",
           "orderLabel": "Nerd Poker #68",
           "segments": [
             {
@@ -3422,7 +3439,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep069-the-stakeout",
           "title": "The Stakeout",
           "date": "April 2, 2014",
-          "description": "With the new found ability to be invisible, the gang keep an eye on the deadly Gnasher to see if it falls to its death after drinking from its poisoned water bowl. Will the dog meet its demise? Where is that faint harp noise coming from? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox. Go to www.naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nAMC’s Turn. Tune in for the premiere on Sunday April 6, 9/8c on AMC\n\nVEEP: Tune into the season 3 premiere on Sunday, April 6th. 10:30/9:30c on HBO",
+          "description": "With the new found ability to be invisible, the gang keep an eye on the deadly Gnasher to see if it falls to its death after drinking from its poisoned water bowl. Will the dog meet its demise? Where is that faint harp noise coming from? Tune in to find out!",
           "orderLabel": "Nerd Poker #69",
           "segments": [
             {
@@ -3442,7 +3459,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep070-the-kitchen-caper",
           "title": "The Kitchen Caper",
           "date": "April 9, 2014",
-          "description": "The rat pack has found themselves in the kitchen as they are onto their next mission to poison the Shaman of the Man Rats. Will they able to finally break the curse? Tune in to find out!\n\nThis episode is sponsored by:\n\nHulu Plus: Go to Huluplus.com/nerd for a free 2 week trial.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+          "description": "The rat pack has found themselves in the kitchen as they are onto their next mission to poison the Shaman of the Man Rats. Will they able to finally break the curse? Tune in to find out!",
           "orderLabel": "Nerd Poker #70",
           "segments": [
             {
@@ -3462,7 +3479,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep071-dwarves-vs-man-rats",
           "title": "Dwarves vs. Man Rats",
           "date": "April 16, 2014",
-          "description": "With the curse lifted, the gang help the dwarves in a battle against the Man Rats that kept them captive. Spoiler alert: These Man Rats are going to get the shit kicked out of them.\n\nThis episode is sponsored by:\n\nSquarespace: Use offer code DIESEL for 10% off and a free trial.\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.",
+          "description": "With the curse lifted, the gang help the dwarves in a battle against the Man Rats that kept them captive. Spoiler alert: These Man Rats are going to get the shit kicked out of them.",
           "orderLabel": "Nerd Poker #71",
           "segments": [
             {
@@ -3482,7 +3499,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep072-heading-down-to-glinishmore",
           "title": "Heading Down To Glinishmore",
           "date": "April 23, 2014",
-          "description": "Mildred (Sarah Guzzardo) is back to join the gang as they exit the mines and finally make their way to the beautiful and bustling town of Glinishmore. Will the town be entirely comprised of clones? Tune in to find out!\n\nThis episode is sponsored by:\n\nBombfell – Go to bombfell.com/nerd for free shipping on custom stylist picked clothes and pay for the clothes you want to keep\n\nHulu Plus: Go to huluplus.com/nerd for a free two week trial.",
+          "description": "Mildred (Sarah Guzzardo) is back to join the gang as they exit the mines and finally make their way to the beautiful and bustling town of Glinishmore. Will the town be entirely comprised of clones? Tune in to find out!",
           "orderLabel": "Nerd Poker #72",
           "segments": [
             {
@@ -3502,7 +3519,7 @@ window.NERD_POKER_DATA = {
           "id": "nerd-poker-ep073-space-ship-attack",
           "title": "Space Ship Attack",
           "date": "April 30, 2014",
-          "description": "The gang has made their way to the center of the town of Glinishmore but something isn’t right. A space ship has landed in the middle of town and a crystal attached to it is taking the souls of the town folk. Could this be the final battle against the Old Man? Tune in to find out!\n\nThis episode is sponsored by:\n\nNaturebox: Go to Naturebox.com/nerdpoker for 50% off your first box of delicious snacks.\n\nShari’s Berries : Use offer code POKER for a special Mother’s Day special.\n\nBombfell – Go to bombfell.com/nerd for free shipping on custom stylist picked clothes and pay for the clothes you want to keep",
+          "description": "The gang has made their way to the center of the town of Glinishmore but something isn’t right. A space ship has landed in the middle of town and a crystal attached to it is taking the souls of the town folk. Could this be the final battle against the Old Man? Tune in to find out!",
           "orderLabel": "Nerd Poker #73",
           "segments": [
             {
