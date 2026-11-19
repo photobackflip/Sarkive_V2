@@ -139,7 +139,7 @@ window.SARKIVE_DISCOVERY_DATA = {
       "releaseDates": {
         "silver-pines": "2026-11-09",
         "tenebris-somnia": "2026-11-15",
-        "big-walk": "2026-11-09",
+        "big-walk": "2026-11-19",
         "invokyr": "2026-11-09",
         "japanese-ramen-simulator": "2026-11-09",
         "mourningwood-lodge": "2026-11-09",
@@ -165,7 +165,14 @@ window.SARKIVE_DISCOVERY_DATA = {
         "the-outskirts": "2026-11-15",
         "stillwake": "2026-11-15",
         "the-old-house": "2026-11-15",
-        "under-review": "2026-11-15"
+        "under-review": "2026-11-15",
+        "anomaly-road": "2026-11-19",
+        "apartment-3502": "2026-11-19",
+        "constable-of-a-ming-county": "2026-11-19",
+        "e30-drift-car-simulator": "2026-11-19",
+        "police-car-suv-simulator": "2026-11-19",
+        "street-boss": "2026-11-19",
+        "stunning-policewoman": "2026-11-19"
       }
     },
     {
