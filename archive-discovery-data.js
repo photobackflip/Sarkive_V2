@@ -173,14 +173,14 @@ window.SARKIVE_DISCOVERY_DATA = {
         "police-car-suv-simulator": "2026-11-19",
         "street-boss": "2026-11-19",
         "stunning-policewoman": "2026-11-19",
-        "house-of-fear": "2026-12-03",
-        "horror-tales-eats-the-world": "2026-12-03",
-        "untold-memories-grandma-s-house": "2026-12-03",
-        "untold-memories-potter-s-field": "2026-12-03",
-        "the-gassal": "2026-12-03",
-        "mythhunt": "2026-12-03",
-        "metro-anomaly": "2026-12-03",
-        "pestilence-2026": "2026-12-03"
+        "house-of-fear": "2026-12-04",
+        "horror-tales-eats-the-world": "2026-12-04",
+        "untold-memories-grandma-s-house": "2026-12-04",
+        "untold-memories-potter-s-field": "2026-12-04",
+        "the-gassal": "2026-12-04",
+        "mythhunt": "2026-12-04",
+        "metro-anomaly": "2026-12-04",
+        "pestilence-2026": "2026-12-04"
       }
     },
     {
