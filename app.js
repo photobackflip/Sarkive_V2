@@ -3699,6 +3699,25 @@
 
   const HOME_LATEST_VODS_LIMIT = 12;
 
+  function primaryLatestVods(day) {
+    const chapterSources = new Set(allArchiveEntries.flatMap(entry =>
+      entry.chapters.flatMap(chapter => chapter.segments.map(segment => segment.videoId))));
+    const usesChapterSource = vod => (vod.copies || []).some(copy => chapterSources.has(copy.videoId));
+    const broadcasts = new Map();
+    for (const vod of day.vods || []) {
+      if (!vod.playHref) continue;
+      const key = vod.broadcastStartUtc ||
+        (day.broadcasts?.length === 1 ? day.broadcasts[0].id : vod.recordingId || vod.id);
+      const previous = broadcasts.get(key);
+      // Keep the chaptered source as the shelf entry; copies remain on the stream page.
+      if (!previous || Number(usesChapterSource(vod)) > Number(usesChapterSource(previous)) ||
+          (usesChapterSource(vod) === usesChapterSource(previous) &&
+           (vod.durationSeconds || 0) > (previous.durationSeconds || 0))) broadcasts.set(key, vod);
+    }
+    return [...broadcasts.values()]
+      .sort((a, b) => (b.broadcastStartUtc || '').localeCompare(a.broadcastStartUtc || ''));
+  }
+
   async function latestVodRecords() {
     const dates = [...(window.SARKIVE_CATALOGUE?.dates || [])]
       .filter(day => day.vodCount > 0)
@@ -3709,9 +3728,7 @@
       if (!response.ok) throw new Error('Could not load latest VODs');
       return response.json();
     }));
-    return days.flatMap(day => (day.vods || [])
-      .filter(vod => vod.playHref)
-      .sort((a, b) => (b.broadcastStartUtc || '').localeCompare(a.broadcastStartUtc || ''))
+    return days.flatMap(day => primaryLatestVods(day)
       .map(vod => ({
         id: `latest-vod:${day.date}:${vod.id}`, kind: 'vod', eyebrow: 'VOD',
         title: day.dateLabel,

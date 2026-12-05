@@ -180,7 +180,10 @@ window.SARKIVE_DISCOVERY_DATA = {
         "the-gassal": "2026-12-04",
         "mythhunt": "2026-12-04",
         "metro-anomaly": "2026-12-04",
-        "pestilence-2026": "2026-12-04"
+        "pestilence-2026": "2026-12-04",
+        "wolf-mate": "2026-12-05",
+        "catsitter-remastered": "2026-12-05",
+        "area-51-the-awakening": "2026-12-05"
       }
     },
     {
